@@ -1,0 +1,81 @@
+Closures: fom chons Haat veturn functions
+5 e(addey 3) does Fave a number , it gives
+Sy «eFine (adder n) (lamda Cy) (#n y))) a function thatadds 3, anol trarfuncton
+remembers thot n was 3,
+“$0 Caddev.2)4) is 7. Mis is remembering (closure) and its the Same as
+mvrying Cx -Ayexty), |
+
+heen
+CAS
+labo) “tired”
+
+(e) “Second!
+Celie “others))
+jp motehes if Key is aorb
+
+u
+
+-COSe Compares a volug ainst severed lists of options
+* Two Shorthand “x i$ veall ote X) ,$0 S clase Ww fren
+CH veasult) Was Me heb ( (quote +) ide iF, andi
+matunes when He keyis + (ov tee symbol quote).
+
+* Go each clause (/t.,- Dang C=. ) Fires when the Key is tor ~.
+
+* COdY means “cat of the cdr, which is Hie 2” element.
+
+* coddr is He Mir
+
+Q22.) Result of Ccons ‘a bE) Cons is wiserk in front‘6o we lnserk 9 (ato
+(ahabeD, (bea) — (8c) 40 ger (a). (abe)
+Aoc | Ls
+
+(dd) error
+O25) Resuit of Cop (lambdaGe) 74h dakes on x ond rewne another tanction thar
+oe (y) Gy b» iol 2) | lL inde & Hol pag cone IG ano
+
+{b) (lambda (y) G1 y)lambda Cy) 24) | = With x=4, you get (lambda Cy Gta “ado 1”
+
+(Q ATTsrOF hncRond «With x-2,,you got (lambda Cy )C ie iee “add 2”
+
+map. fehamis a Kt of those’ Punctions
+
+ie Peal ope Cine ap Clambda GY] «find innermost ptece: “multiply by 2” ¢ “muttiply by 3%
+(smbda (y) ine ED i? _| Cor <that lists) takes the (stone ,“muttiply y 2”
+_(@)6 (a ‘in (A) evvor * outer paranteses apply it to 4, giving 2° ne 8
+wa za car (2 CA) map calls caron each: 2) C34) (56
+oN) ioe Resulhis. (4 (4 13/5) ) ?
+| Co\(246 > @ neared 23
+
+| MENT CABS Re ATR
+a2) Resuit oF Fotdi cons O23) | [start
+
+2 () ((0)2)3 1 (cons 1'0) _ mn
+oO Cs =e re (10239382) 5 (ons 2'0)) (2A)
+
+= - Hy He hd (321) ia
+Result of +e followin A. "a 1 £2) + 44 js'udd 1” and £2 is “maltiply by 3?
+we Sede (x) 2 , 2-Clambda. Gees te ond calls iton i a
+
+( \ d Cry 4) aay Ned +02 awes 3
+{tela mb mere a 3)))) 2 Oapted to 2. gues b
+(a) a listo Wickens pa tee 1S C316)
+
+(hb) C2 6) (3ib))_| a
+4. First takes f and calls iton (0, 2° is “add 1”
+Q28) Resutt of : (Clambda (ft) (410 y). Bs Replace + by Nadd 1%=> (lambdaix)G x1))10)
+Cambda (x) Gx 407) | 3. Replace x with (0 to act (+ 10 4) which is 14
+a) 14) (c) (\arbda (x). Cr x 1)) Cis is Preduction lambda (Af. f10)(Ax. x11) Cx)?
+
+Ob) io (d) error J
+Compose tures 2 functions and relMins a new Func that
+ia Ret oF 0 Peake Ccampoe Fay vung 9 fist then f, Here fis*x2and g is“t3”
+amlod a (x) 1.Run 9 firsts 443.54
+(comp 052 Conwy (x) al ae tiga $ on that: t+ 2 = 1H.
+¥% ult §
+on" Get et |
+
+a -
+
+i Scanned with
+| Bcamscanner |

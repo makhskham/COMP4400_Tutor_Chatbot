@@ -1,0 +1,80 @@
+ce What is a green cut?
+
+A ape only prunes work that cow
+
+aA cuttnhat a ec the Logi faerie ont Braet different resatt, | ie
+(by F at improves: ffickengy So removin, \rwowld- Te give the sa Pad
+ithouh changing ancwerd a ri yee slow! a —t
+© er aed orily in Feuusive ga ay Tlf rogtayn ica ia Me iRyeu ge
+YeAiCates 2 19 | ihe @ tl
+@'A cut tat fails ug ir
+rae does +s miki A. Prolag trier dauce (first and p(a) matcnes =
+o. wi a
+‘ 2. \4-4nen hits! which discards the ms
+= RO, ea remaining claudes fOr p, So pCbd&gone, &
+(0) Xa; X2b— 3. There ore no atematires So X=a =z
+|) false | Without the cut, the answer would be “(@. ;
+Jas Ris He OuUE OF 17. sve £00), Prolog calls. 9X), whigh firs .
+it X= te | Ales x X =a Next odes shed so ‘and it ats. ©
+3 = 1} 4 | olf the leftover choice point inside gs)
+WX) 2 900. im peal | Which, wag clause 2 with Y=b- So bis| 1
+2= (XxX), never o Withouk the cut = ¢ (4), The fe
+=a; X=b ©) X=b only | out & tothe right of 90x), ie Ne Freezes im
+D_@yNowe| = |_| whatever ze) cote fire =
+mor Wah ste result oF He Sl The length o tthe empty \stis O Qnol th
+Pt (1, 0) i engin tot a te is: fi re nan the. ae =
+7 —p(t-!T1, wr P(t, Dp Nas. Niet. mrs tail Cis is Protog’s arithmetic evalus
+‘Past, akOr, SO Nis Nit 1 computes. the sum. j-- _
+axe | Gee, | tao a =e
+| 0) X22) iK= i= 3) ||. 4,0,¢ po} | needs bed, ND) ge
+ae Ecol NI) [_ineeds perch nt”)
+Wis wrong becauce Me reuarsion dele, NY “needs PCC, aay mn
+computes one final vane onthe way |'>(0), N47) ht alae 4: so N1!'=0__ =
+out up. sok Ate answer at each level. pac area ea Eom 1 then 2, then 3 _| a
+Juere’s only one Solution because clawed) bi
+
+only. mat es [1 gnd clause 2 only matches. non <empty Niste, Sono other path exicts
+fe
+_ Dlso., Hae Yeuurtive call. comes before the is and orp p04. ca can oaly evaluate is when ‘the an
+al “vight side Cats alrendy Known, $0 tne order math _Bb
+(Orne vemarnng result f7 the foloig. | Tnic is emer *Kiton dementoe Me ait 5
+| 4 » CXI- sid | 5 « Clause 1 Soy 4 i¢ the head nate X=a_ i
+
+De Nae pix, m™, Man clause 2 Saye td drop the Kead
+
+peg x4 ta jbc). ie in the tails 2 (X, 0b seh)e Tat gives 5
+Oa) o) Xzc; bby danse 4 again 6
+
+| WYXzebi Ge We byXech)_ -acitrabe Again for X=c., av Haat, > (Cae)
+
+“WS mean} presen frase Por next answer
+}
+
+motenes neither clauses It dails. The. SSemicolo-gs
+r Variable X jt unbound so Prog generates £(ry Cleat,
+
+[ ove) ne Firsk ceturaing retul fis:
+
+p(L3,¥).
+FLAKY) = meroe (A, ¥),. Gti,
+(lo), La, cybl), oi
+(e) no
+Cray
+
+oe
+
+ae
+
+J 40 report exept success.
+
+The eh istica subset of anything Clause 1).
+“Otherwise, the fistelement A must bea member of Y
+‘and the reynaining Clements must be a subset too.
+
+member (a, fac,b 1) js true, then p (C1, [ac,b]) is true.
+The query has np ald Su theres nang
+
+EQS mm
+
+| Scanned with
+| © camScanner™ |

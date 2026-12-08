@@ -1,0 +1,107 @@
+Clause:
+
+_ faaywnat is the resuik of rinnng |
+ae te following: 9
+at-b.
+bia
+lal | | | | te
+
+; ae | on unite opp |
+b) Talge. Ca)ae son Prolog |
+) i hoenentn Hon.
+| Option A Ophon. Be
+5 Fy A onl more O75 i Fa re
+A) Ne |
+
+___| @saacestor(x,¥ )v parent (KZ)
+1) a pairent KZ v tancestor ZY)!
+
+| vanceskov (2,4)
+
+Dp) 3!
+: 1, |
+
+d 2mm
+ren tC pov
+(by Parent (yoha mary). |
+zai arent ohn mary).
+L (d) pacent(yohn, mary) Para
+
+QG) wha pair cannot Wnthy?, 1
+
+ra)e
+f Cal)
+
+iiresp od
+
+tor (z,Y).
+
+“the ule ancestor (%, Y
+parent (K,Z),, ances
+
+1 OQnswer_avrives
+
+> ass ng final penod _
+|" p(X,X) and p
+| but the otver term saus b, and
+1A p oy Lj t | A lbT AN tae others wirk Xen @),
+a andi p(ba) |_|
+
+_ 1Q4) Whiga Horn douse.
+
+Qa) Whats the result of running| + Program T ealls. p firsts before anythi |
+at 1 a=. on. the Riniate ned else?, So ir oops imme iately © Se;
+_| progtams ? [| | é
+iid oraytam I Program IT : Program II proves fine (its a fact), =
+
+|} Pt= 9 iQ |! Pi QoP- but? then it mus Fb prove Fagen,
+|e ee ee al n* Z
+® Both. terminate () both loop> ihere’s no (rhuse tnat ever ends the =
+CMe: Ast loops , 2nd: Terminates recursion.
+(ad The Ast terminates ,2na loops
+The (ule to memorize is that 4 recursive predicate needs o base case f
+Mat Can actually be reached, and Should come before the recursive
+
+Tre ate 1s A> b ma~b>..., beause
+clause 4 is tried before the Fact a. on
+Mme 3+ Option) «% Me trap because
+standard Prolog means loops.
+
+—_\n.B +e Fiver clause is the fact p., $0 the if
+—fiend sieperds lation with true. ln A
+xe. Looping ire, mes Fisk. The clauses
+he dean re ae only ee ies
+You press 5 to_ask more gts. ,.8 woulatrysh
+goth nd rulaus £ and oop bitte Hsp? _|
+
+chal Lemrinh =| | me | = = |= |= |
+
+_—> Capital =P
+
+> wassing comma
+
+rb)” 3 +e Firs X gers.
+
+(a
+a $6. the Second X must also be a,
+
+} jy
+
+Kain), and — matches any ting in @>-
+— A HOm Clause isa logical 02 with atmos}
+one positive Cnon7) parr. The mle 42-8,
+means “Band Cimply A”, andt_in logic
+CBAC) >A is Qquivalent te. 1B v1C VA.
+
+lem ovr fem onan! can gan | | | | | | | | a
+
+Lviancestor(X% ,Y)~
+
+Wad cfalys positive, which gives.
+
+$0 the Cody goals become negated aad
+A paren d_ stays hanced tor (Zi yre |
+
+()parent OZ) vancestorZ,4) | Ancasbor (X,Y2- A tack ig.q clause wilh _ ,
+| V.ancestor ach |_| |_| only te positive port, and a query is one j
+C)rancestor (x, Vv parent (X,2) | with only negated parts.

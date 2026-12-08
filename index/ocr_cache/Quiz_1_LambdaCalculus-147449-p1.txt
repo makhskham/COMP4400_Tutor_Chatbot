@@ -1,0 +1,59 @@
+Question 1
+
+Which of the following is a valid lambda expression?
+
+O 4x-x y)
+v@ Ax. (x y)
+
+O (Ax. )xy
+
+O A(x y).x
+
+Question 2
+
+Which of the following is not part of the lambda calculus?
+
+O Variables
+O Abstraction
+Oo Application
+
+v©@ Assignment
+
+Question 3
+
+What is the result of B-reducing
+(Ax. Ay. x) y?
+
+O Ay.
+OY.
+v@ 2z.
+© x.
+
+Question 4
+
+Which lambda term correctly represents TRUE?
+
+O At.Af. fF
+
+V@ At-Af. t
+
+O Ax.
+O
+
+Ab.
+
+y
+
+x
+
+x
+
+b
+
+1/1 point
+
+1/1 point
+
+1/1 point
+
+1/1 point

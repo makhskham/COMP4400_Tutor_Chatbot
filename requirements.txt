@@ -1,0 +1,4 @@
+flask
+numpy
+pydantic>=2
+pywebview

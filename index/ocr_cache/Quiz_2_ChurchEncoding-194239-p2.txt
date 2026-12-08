@@ -1,0 +1,39 @@
+MUS:
+
+Which statement about FALSE = At.Af. f is correct?
+
+¥®@ It is «-equivalent to the Church numeral 0
+O It is n-equivalent to the identity but not «-equivalent
+
+O It is a distinct term from every numeral
+
+Oo tt reduces to the identity combinator
+___ Question 6
+
+TRUE and FALSE are defined so that a boolean is:
+
+Oa bit stored in a closure
+
+O 4 numeral restricted to 0 and 1
+
+Oa pair of alternatives
+
+v@® 3 selector that picks one of two arguments
+
+Question 7
+
+Let Q = (Az. z z) (Az. z z). Under normal order,
+AND FALSE Q
+
+reduces to:
+
+v@ FALSE
+
+O Q, soit diverges
+© TRUE
+
+O it depends on the reduction order inside Q
+
+1/ 1 point
+
+1/1 point

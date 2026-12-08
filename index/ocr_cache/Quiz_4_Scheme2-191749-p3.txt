@@ -1,0 +1,45 @@
+Question 7
+The result of
+
+(map (lambda (x) (x 2))
+(list (lambda (y) (+ y 1))
+(lambda (y) (* y 3))))
+
+© Allist of functions
+© (26)
+© (35)
+
+v®@ (34)
+
+Question 8
+which of the following is a functional rewrite of
+
+(define (sum Ist)
+(if (null? Ist) O
+(+ (car Ist) (sum (cdr Ist)))))
+
+© (apply + Ist)
+
+© (map + 1st)
+¥®@® (foldr + @ 1st)
+
+© (foldl + @ lst)
+
+Question 9
+
+The result of the following
+
+((lambda (f) (f 10))
+(lambda (x) (+ x 1)))
+
+© 10
+v@ 11
+O (lambda (x) (+ x 1))
+
+O error
+
+1/1 point
+
+1/1 point
+
+1/1 point

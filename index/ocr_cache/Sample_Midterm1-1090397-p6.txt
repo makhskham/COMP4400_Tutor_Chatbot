@@ -1,0 +1,59 @@
+——____——. Page tt a ——-
+(a)
+(byt “”
+{" a\ (e) nome of tive above
+
+QS. The result of the following is
+
+(define (eal expr)
+(if (eal? (eds expry)
+(ear expr)
+(ease (cade expr)
+("+ (+ (ear expr) (eal (ede (ede expr)))))
+(= (= (ear expr) (eal (edr (ede expr)))))
+
+»)
+(cal "(1 = 2— 3))
+
+(a) -1 (d) 3
+
+(b)
+fe) 2) (c) none of the above
+\
+
+Q36. What is the normal form of (Az.Ay.ryz)(Aa.a)?
+
+| @ avy Pa (c) Aa.o z
+(b) Ay.(Aa.a)y 2 (d) =
+
+Q37. The Y combinator Y = Af.(Az.f(rz))(Az.f(zz)) is used for:
+
+(a), Encodin, (c) Performing Church-Turing conversion
+
+Creating recursive functions in pure lambda|
+(d) Eliminating free variables
+
+Q38. Which of the following expressions is NOT in normal form?
+
+(a) Az.yr (c) Aw.Ay.zcy
+1) Az.Av-v)z_] (@) zQv.v)
+
+Q39. The expression (Az.rrx)(Az.rrz) when reduced:
+
+(c) Grows infinitely without terminating)
+(d) Reduces to the identity function
+
+(a) Gives Az.rrz
+(b) Terminates in 3 steps
+
+Q40. What is the result of applying the Church numeral 3 to the successor function and 1?
+
+(a) 1 (c) 3
+(b) 2 \@ 4 \
+
+Q41. Which statement about n-reduction is correct?
+
+(a) Azr.fa > f (c) (Az.M)N > M[z:= N]
+ie = fron (d) Ax. + Ay.y
+
+Q42. In call-by-name evaluation, (Az.Ay.y)((Az.zz)(Az.zz)) evaluates to:

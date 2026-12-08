@@ -1,0 +1,18 @@
+SR a a
+
+4 * Page 8 of 8
+F (a) (Axx) y (c) (Axy) z
+(b) Ax(x y) (A) (Ax.(x x)) (Ax. (x x)
+Q53. What is the Church Numeral 2?
+@n (d) AfAx.(f fx )
+(b) ARE f)
+
+(©) Ax.AL(E (F x)) (ec) ALAx.(F (f x)
+
+Q54. Why do we need a fixed-point combinator in lambda calculus?
+
+amed functions
+(a) To evaluate expressions faites (© Pompe recursion without ni a functions 7
+(b) To define loops
+
+(d)~To-climinute free variables

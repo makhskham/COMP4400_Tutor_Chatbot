@@ -1,0 +1,68 @@
+— ee es ee ee ~se
+
+fiiieeidiataiiiiteeeeeees See. kT _— a
+(a) A let of funetions (fe) (5)
+ih) (28) { (d) (3.6)
+
+Q28. The result of the following
+
+((lambxta (1) (f 10))
+(lambda (x) (+ x 1)))
+
+foal (c) (lambda (x) (+ x 1))
+
+(b) 10 (d) error
+
+Q29. Result of the following is:
+
+(define (compose f g)
+(lambda (x) (f (« x))))
+
+((compose (lambda (x) (* x 2))
+’ (lambda (x) (+ x 3)))
+4
+
+me jos)
+(b) 11 ‘d) error
+Q30. Which feature allows Scheme to implement length eo recursion?
+
+(a) Tail recursior Lazy evaluation
+fattern matching
+
+‘(c) Higher-order functions (e) Dynamic scoping
+
+Q31. What is the result of
+
+(foldr +1 (map (lambda (x) 1) °(1 2 3)))
+
+(a) 3 (c) 5
+(b) 4 (d) 6
+
+Q32. What is the result of
+
+(foldr + 0 (map (lambda (x) x) '(1 2 3)))
+
+(a) 3 G
+(b) 4 [@) 6
+Q33. In WordCount MapReduce, what does the combiner do?
+
+(a) Sorts keys (c) Replaces reducer
+[C0 Aeregates locally before shuffle (d) Removes stop words
+
+Q34. The results for the following program is
+
+(define (cal expr)
+(if (null? (cdr expr))
+(car expr)
+(case (cadr expr)
+(’+ (+ (car expr) (car (cdr (cdr expr
+
+)))))
+(’— (— (car expr) (car (cdr (cdr expr)))))
+
+)))
+(cal '(1—2—- 3))
+
+Scanned with
+
+CamScanner"

@@ -1,0 +1,72 @@
+10_LLM2_Foundation.pdf: 154 chunks
+11_LLM2_ThinkingModels.pdf: 115 chunks
+12_LLM3_RAG.pdf: 258 chunks
+13_LLM4_FineTuningandDistilling.pdf: 105 chunks
+1_Overview.pdf: 32 chunks (3 pages read with OCR)
+2_Lambda.pdf: 25 chunks
+3_Scheme.pdf: 29 chunks
+4_MapReduce.pdf: 27 chunks
+5_Prolog.pdf: 81 chunks (5 pages read with OCR)
+6_CutOperation.pdf: 58 chunks (1 pages read with OCR)
+7_AxiomaticSemantics.pdf: 154 chunks (1 pages read with OCR)
+8_LLM1_Ollama.pdf: 154 chunks
+9_LLM1_GBNF.pdf: 181 chunks
+Assignment_1.pdf: 2 chunks
+Assignment_2.pdf: 2 chunks
+Assignment_3.pdf: 5 chunks
+Assignment_4.pdf: 3 chunks
+Assignments Explained\Assignment_1_Walkthrough.pdf: 15 chunks
+Assignments Explained\Assignment_2_Walkthrough.pdf: 9 chunks
+Assignments Explained\Assignment_3_Walkthrough.pdf: 10 chunks
+Assignments Explained\Assignment_4_Walkthrough.pdf: 19 chunks
+Chapter5.pdf: 73 chunks
+khamzal_4400_assignment_hoare_logic.pdf: 5 chunks
+khamzal_4400_assignment_lambda.pdf: 3 chunks
+khamzal_4400_assignment_scheme.pdf: 3 chunks
+Midterm 1 Study Guide\Midterm_1_Study_Guide.pdf: 50 chunks
+Midterm 2\Guide\Midterm_2_Guide.pdf: 120 chunks
+Midterm 2 Study Guide\Midterm_2_Extra_Practice.pdf: 78 chunks
+Midterm 2 Study Guide\Midterm_2_Study_Guide.pdf: 45 chunks
+Midterm1_Study.pdf: 42 chunks (14 pages read with OCR)
+Midterm2_Answers.pdf: 69 chunks
+Quizzes\Quiz 1_LambdaCalculus.pdf: 3 chunks (4 pages read with OCR)
+Quizzes\Quiz 2_ChurchEncoding.pdf: 2 chunks (4 pages read with OCR)
+Quizzes\Quiz 3_Scheme1.pdf: 2 chunks (3 pages read with OCR)
+Quizzes\Quiz 4_Scheme2.pdf: 2 chunks (4 pages read with OCR)
+Quizzes\Quiz 5_Prolog.pdf: 3 chunks (4 pages read with OCR)
+Sample_Midterm1.pdf: 10 chunks (8 pages read with OCR)
+
+1968 chunks total, embedding...
+  embedded 64/1968
+  embedded 128/1968
+  embedded 192/1968
+  embedded 256/1968
+  embedded 320/1968
+  embedded 384/1968
+  embedded 448/1968
+  embedded 512/1968
+  embedded 576/1968
+  embedded 640/1968
+  embedded 704/1968
+  embedded 768/1968
+  embedded 832/1968
+  embedded 896/1968
+  embedded 960/1968
+  embedded 1024/1968
+  embedded 1088/1968
+  embedded 1152/1968
+  embedded 1216/1968
+  embedded 1280/1968
+  embedded 1344/1968
+  embedded 1408/1968
+  embedded 1472/1968
+  embedded 1536/1968
+  embedded 1600/1968
+  embedded 1664/1968
+  embedded 1728/1968
+  embedded 1792/1968
+  embedded 1856/1968
+  embedded 1920/1968
+  embedded 1968/1968
+
+wrote C:\Users\makhs\Desktop\KHAMZAL110120302\Fall 2026\COMP-4400 Principle of Programming Languages\Chatbot Project\index\chunks.json and C:\Users\makhs\Desktop\KHAMZAL110120302\Fall 2026\COMP-4400 Principle of Programming Languages\Chatbot Project\index\vectors.npy (1968 chunks, 384 dims, 76 from OCR)

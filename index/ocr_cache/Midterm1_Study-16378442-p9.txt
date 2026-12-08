@@ -1,0 +1,115 @@
+— Keo functions .
+
+Uy ‘Lambda Calculus |
+
+(Q2b - M54)
+(PART A* The La
+
+uage
+
+* has no numbers, No loops, no iS; ne assignments
+- GerMing is buile From tunckons and
+Ware ore only 3 Hinds of expressio’s «
+
+LL WRIFKEN | | MEANING |
+
+% Oo name _
+oe AyE cy Fanen op with
+avameley x
+and body &
+€4,€2 Call Funckto n .E4
+On arguement &-
+
+| We bat way to read. vx. E is So function that
+n
+
+fokes x 0
++e parameter
+
+retums E”. TuLdot separates
+thas the ody , $0 Oe
+
+cis He Hdentity tundion take xpreHirn x’).
+App hatin is" just wetting 2 things Side
+Side, $0 fa means “call £ ona’
+
+(Ax.xtl) 3. Cals iton3..
+
+So Lux.n+] takes a numberand adds 1 and
+
+Rule 2:the bodu of a A extends as far fo the
+
+(Two. rules that remove: ambiguity viqut as passible. Axx ya. means Ax..(xya)
+
+2 1- application ascaciate \err, So ME KY g aN belong tone functions body.
+xyz means (x y )z , meaning “call x ony, Shorthand: A .y.£ means Ax-dy o£. 4 funciion
+Wen cal +e resulh on. 2.” with 2 paramerers is really a function that
+
+returns. another.
+
+function whichis called eurrying.
+
+50.AY-Ay- x-y is take x, and give bocka function tat takes y and computes. x-y.”
+
+‘Fee wnd bound Variables
+
+A variable is bound: \¢ itt the parameter of a A that encloses it, and free it no
+mMAsig A names it. IM Axx Vai is bound (the Ax names it) and y is free.
+0
+
+Bound variables Ave just place
+with different placeholder nam es . Free variables come
+
+|B reduction? How you avtuatly eampute (Ex) (ux) 3
+Apelyig a function replaces its parameter (AX-K“x)3_
+witty ¢
+
+x replaced oy &
+
+ders, $0 Ax.wand Ay.y ave Me same fuaction
+bm oultide Me expression
+
+=> 3
+
+“7 3"S,
+Qvomenen F:(Ax.E)A>E with every CAY-X J ta¥-y)> (Ayry)Oy Y) > Agoy
+
+By Rule 1, (Ax-Ay.x-y)'5 2means (CA Y .x-y) 5) 2 PUB sist Oka hehneat (5) gees
+
+4o+vu_ourer AG) , and Me secon
+Ox. dye xy) 92> Cry. 5-y
+
+— ey Coe ae
+
+@) goes to he inner
+2° > 5-2,
+
+Seal,
+
+ix- conversion: Renaming to avoid capture
+Consider Ona :
+
+Substituke blin
+me ner é
+
+by
+(AX AY xy
+Renaming" boun
+
+Nome_as a bound oné ina finct
+
+xy) y where the aguement is Hu tree variable y. It you
+
+capture
+
+ou ger Ay. pwhich 1S wrong sth free oF d
+Sake Hy is foypennin€ the und yadable tis Ch renverstaad:
+perenne trea
+variable ev chan Sn AX.%,Ay-Y,andA2.2_
+whene er bud rgomehy cOngat & He igri ail Witt He sdine
+on, rename before you subshinte , important
+
+and\2.2_ gre all iden-
+
+| Scanned with
+| © camScanner |

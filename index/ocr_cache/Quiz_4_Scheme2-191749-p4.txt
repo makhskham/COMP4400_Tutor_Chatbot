@@ -1,0 +1,15 @@
+Question 10
+Result of the following:
+
+(define (compose f g)
+(lambda (x) (f (g x))))
+
+((compose (lambda (x) (* x 2))
+(lambda (x) (+ x 3)))
+4)
+O 8
+© 11
+v® 14
+© error
+
+1/1 pc

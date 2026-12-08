@@ -1,0 +1,34 @@
+Question 7
+
+Prolog uses which strategy for resolution?
+
+O Breadth-first
+O Bottom-up
+v©® Depth-first, left-to-right
+
+O Random
+
+Question 8
+
+What happens when Prolog backtracks?
+O Deletes facts
+O Reorders clauses
+
+© Restarts the program
+v@ Undoes variable bindings
+
+Question 9
+
+Which statement best summarizes the difference?
+
+O Prolog is weaker but safer than Datalog
+
+O Prolog is a restricted subset of Datalog
+© They are equivalent
+v® Datalog is a restricted, decidable subset of Prolog
+
+1/1 point
+
+1/1 point
+
+1/1 point

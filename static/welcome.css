@@ -1,0 +1,123 @@
+.welcome { position:absolute; inset:0; z-index:9; overflow:hidden; text-align:center; cursor:pointer; background:radial-gradient(ellipse at 50% 82%,#f4e5fa,transparent 64%),#fff; }
+.welcome[hidden] { display:none; }
+
+/* The three lines of copy are centred as a column, so "Hello!", the tagline and "Click to start"
+   all share one centre line. The padding-left on the heading cancels the tight letter-spacing,
+   which would otherwise push "Hello!" a hair to the right. */
+.welcome-copy { position:absolute; inset:20% 12px auto; z-index:1; display:flex; flex-direction:column; align-items:center; text-align:center; }
+.welcome-copy h1 {
+  display:inline-block; margin:0; padding:0 .06em .04em .02em; text-align:center;
+  font-size:clamp(56px, 19vw, 80px); letter-spacing:-.04em; line-height:1.1; font-weight:700; color:#9142ff;
+}
+.welcome-copy h1 span span {
+  display:inline-block;
+  padding-inline:.025em;
+  background:linear-gradient(170deg,var(--ink-top),var(--ink-bottom) 64%,#fff1f9 105%);
+  background-clip:text; -webkit-background-clip:text; -webkit-text-fill-color:transparent;
+}
+.welcome-copy h1 span span + span { margin-inline-start:-.055em; }
+.welcome-copy h1 span span:nth-child(1) { --ink-top:#FF7B00; --ink-bottom:#ffad83; --delay:0ms; }
+.welcome-copy h1 span span:nth-child(2) { --ink-top:#ff967e; --ink-bottom:#FB65B0; --delay:130ms; }
+.welcome-copy h1 span span:nth-child(3) { --ink-top:#FB65B0; --ink-bottom:#ee9cd8; --delay:260ms; }
+.welcome-copy h1 span span:nth-child(4) { --ink-top:#cc75ed; --ink-bottom:#e5a5f3; --delay:390ms; }
+.welcome-copy h1 span span:nth-child(5) { --ink-top:#9142FF; --ink-bottom:#bb87fa; --delay:520ms; }
+.welcome-copy p { margin:14px 0 0; width:100%; text-align:center; font-size:16px; font-weight:500; }
+.welcome-copy .welcome-hint { margin-top:24px; font-size:14px; color:#624771b5; }
+
+/* Tiny stark-white dots that rise from behind the orb and keep going; a few at a time. */
+.welcome-dots { position:absolute; inset:0; z-index:0; display:block; pointer-events:none; }
+.welcome-dots i { position:absolute; left:var(--x); top:var(--y); width:var(--s); height:var(--s); border-radius:50%; background:#fff; }
+.welcome-dots i:nth-child(1) { --x:15.7%; --y:39.4%; --s:3px; --t:16s; --d:-8.8s; }
+.welcome-dots i:nth-child(2) { --x:33.8%; --y:47.9%; --s:4px; --t:18s; --d:-2.7s; }
+.welcome-dots i:nth-child(3) { --x:51.8%; --y:35.3%; --s:3px; --t:17s; --d:-14.5s; }
+.welcome-dots i:nth-child(4) { --x:69.1%; --y:52.3%; --s:3.5px; --t:19s; --d:-6.7s; }
+.welcome-dots i:nth-child(5) { --x:85.3%; --y:43.8%; --s:3px; --t:16.5s; --d:-11.6s; }
+.welcome-dots i:nth-child(6) { --x:7.6%; --y:50.6%; --s:3px; --t:17.5s; --d:-4.1s; }
+.welcome-dots i:nth-child(7) { --x:42.6%; --y:41.2%; --s:3.5px; --t:15.5s; --d:-12.9s; }
+.welcome-dots i:nth-child(8) { --x:77.2%; --y:37.6%; --s:3px; --t:18.5s; --d:-9.3s; }
+.welcome.departing .welcome-dots { opacity:0; transition:opacity .4s ease; }
+@media (prefers-reduced-motion: no-preference) {
+  .welcome-dots i { animation:welcome-dot-rise var(--t) linear var(--d) infinite; }
+}
+@keyframes welcome-dot-rise { from { transform:translateY(0); } to { transform:translateY(-900px); } }
+
+/* top stays fixed; the pullback animation in welcome.js moves the orb with translateY only,
+   so the whole transition can run on the compositor thread instead of forcing layout on every
+   frame (which is what made it stutter when top itself used to be the animated property). */
+.welcome-orb { position:absolute; z-index:2; top:85%; left:50%; translate:-50% -50%; width:105%; aspect-ratio:1; padding:0; border:0; border-radius:50%; background:none; cursor:pointer; }
+.welcome-orb:focus-visible { outline:none; }
+.welcome-orb::before {
+  content:""; position:absolute; inset:-40%; z-index:-1; pointer-events:none;
+  background:var(--orb-halo);
+  filter:blur(clamp(20px, 6vw, 44px));
+  opacity:.9;
+}
+.welcome-gaze { transition:transform 100ms ease-out, opacity .65s ease; }
+.welcome.departing .welcome-orb { pointer-events:none; will-change:transform; }
+.welcome.departing .welcome-copy { opacity:0; transition:opacity .25s ease; }
+.welcome.departing { background:white; }
+.welcome.departing::before {
+  content:""; position:absolute; inset:-3%; pointer-events:none;
+  background:radial-gradient(circle at center,#fff 0 12%,transparent 44%),
+    conic-gradient(from 18deg,#fff 0deg,#f3def5 35deg,#fff 66deg,#fff 87deg,#f7e2eb 118deg,#fff 151deg,#f0e1fa 190deg,#fff 220deg,#fff 247deg,#f7e1ee 282deg,#fff 320deg);
+  filter:blur(20px);
+  animation:welcome-beams-in 1.15s ease-out both, welcome-beams-drift 9s ease-in-out infinite alternate;
+}
+
+/* The wink: a soft halo of light that surrounds the whole orb (not an oval), plus a sparkle
+   next to the eye that winked. */
+.welcome.winking::after {
+  content:""; position:absolute; z-index:1; left:50%; top:50%; width:118%; aspect-ratio:1; translate:-50% -50%; border-radius:50%; pointer-events:none;
+  background:
+    radial-gradient(circle at center,#fff 0 22%,#fff2e6f2 32%,#fbc6e8cc 46%,#d9a0fa80 62%,transparent 76%),
+    conic-gradient(from 8deg,#fff0 0deg,#ffd9b8d9 12deg,#fff0 30deg,#fff0 56deg,#f3c6ffd9 72deg,#fff0 92deg,#fff0 116deg,#ffe3c8d9 134deg,#fff0 152deg,#fff0 182deg,#f6c9f2d9 200deg,#fff0 220deg,#fff0 248deg,#ffd9b8d9 266deg,#fff0 286deg,#fff0 314deg,#e6c2ffd9 332deg,#fff0 352deg);
+  -webkit-mask-image:radial-gradient(circle at center,#000 36%,transparent 74%);
+  mask-image:radial-gradient(circle at center,#000 36%,transparent 74%);
+  filter:blur(6px);
+  animation:welcome-wink-halo 1.2s ease-out both;
+}
+.welcome.departing .orb-eye { animation:welcome-eyes 2.15s ease-in-out both; }
+.welcome.winking .orb-eye { animation:none; stroke-width:5; filter:drop-shadow(0 0 2.3px #fff9); }
+.welcome.winking .orb-eye:not(.welcome-right) { d:path("M0 41L0 53"); }
+.welcome.winking .welcome-right { d:path("M3 43L-1.5 47L3 51"); stroke-linejoin:round; }
+.welcome-star { position:absolute; left:67%; top:27%; width:19%; height:19%; overflow:visible; opacity:0; pointer-events:none; filter:drop-shadow(0 0 4px #fff) drop-shadow(0 0 12px #ff9fe0aa); }
+.welcome.winking .welcome-star { animation:welcome-wink-star 1.2s ease-out both; }
+@keyframes welcome-wink-star {
+  0% { opacity:0; transform:scale(.3) rotate(-35deg); }
+  25% { opacity:1; transform:scale(1.15) rotate(10deg); }
+  55% { opacity:1; transform:scale(.95) rotate(14deg); }
+  100% { opacity:0; transform:scale(.8) rotate(22deg); }
+}
+@keyframes welcome-wink-halo {
+  0% { opacity:0; transform:scale(.7) rotate(-10deg); }
+  28% { opacity:1; transform:scale(1) rotate(0deg); }
+  100% { opacity:0; transform:scale(1.28) rotate(12deg); }
+}
+@keyframes welcome-beams-in {
+  from { opacity:0; }
+  to { opacity:.55; }
+}
+@keyframes welcome-beams-drift {
+  from { transform:translateY(3%) rotate(-10deg) scale(1.08); }
+  to { transform:translateY(-2%) rotate(17deg) scale(1.14); }
+}
+@keyframes welcome-eyes {
+  0%, 14%, 80%, 100% { d:path("M0 32C0 36 0 40 0 44"); }
+  26% { d:path("M-3 38C-1 38 1 38 3 38"); }
+  38%, 65% { d:path("M-5 36C-2 40 2 40 5 36"); }
+}
+.welcome.finished { opacity:0; transition:opacity .22s ease; pointer-events:none; }
+@media (prefers-reduced-motion: no-preference) {
+  .welcome-orb::before { animation:welcome-orb-halo 3s ease-in-out infinite alternate; }
+  .welcome:not(.departing) h1 span span { animation:hello-wave 1.8s ease-in-out var(--delay) infinite; }
+  .welcome:not(.departing) .orb-eye { animation:tutor-blink 4.8s ease-in-out infinite; }
+}
+@keyframes welcome-orb-halo {
+  from { opacity:.75; transform:scale(.94); }
+  to { opacity:1; transform:scale(1.08); }
+}
+@keyframes hello-wave {
+  0%, 48%, 100% { transform:translateY(0); }
+  24% { transform:translateY(-.12em); }
+}
+@media (prefers-reduced-motion: reduce) { .welcome-gaze { transition:none; } }

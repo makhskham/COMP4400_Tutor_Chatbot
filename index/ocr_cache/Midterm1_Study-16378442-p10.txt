@@ -1,0 +1,66 @@
+| |__ Joc
+
+RE | | Pt 1
+sre SURETY 4) Wa does Cit C4 ) return ia Shee?
+
+Wak does (cdr(aCbe)d)) retum?
+
+oe)a) n Seven only li er ac false and every -
+
+Tw fist Clement is a So whats leftys od ick gelse aunts as tre, including He
+list and 0. So the test SC) US the
+
+Qu
+f reHarns We then-branch 4 ,
+What does (cons’Ci2)’ (34) return? uid Aitare from lan nages where an
+Isy.
+
+(
+
+i penne? s ; om Chapty collection is
+= ewe inserting 2) asone element into '
+= We list as de First element. 5) Using te RECURSIVE cal From @35 (each
+
+dause“calls cal an the rect of te St),
+
+3) Whal do es Cfoldr-0 “(0 + 3)? return? Aa ig (ca) ’ClO-44+3))2 }
+foldr nests to He vight a left: Ccal’ (lo - 483% Cro (calCA#3))
+(Hol-4-3 o> Won (cal C43) = (+4 Ccal’“(3)))
+Clo 43>) = (+ 3) =F because
+(-10 4) Ceal/(3 hits the base ease. Sa the
+= q totais (-lo t)=3
+
+ed |
+
+4) With (define ( Clambdalx) >:
+) dine Saar Haier carcdr) | aa oan JTRS - a SAREE Ao
+ioe: pale: ir Pee ae SS Se
+
+j which i 44 a mary ex an 6 e neti
+iS Car applied to (2 8)=2 Te _ Sort PG se fa x Tel.
+« parame rs is ceally a neko
+5) wna does (lambda lx y>(r x¢ 1) cag “another function W tenis calleo|
+n
+
+|
+[
+|
+|
+
+Ad ) return ? cHion ini eace eames x-y
+=3 ond y=4 So (+3074 2) fe alc a | q
+(438) = 44 lata A that en
+6) Wok does (ma p+ ’(1 23) ‘Clo 20 36) mae x iad ar
+return 2 v lables tome
+
+Cit 22 38
+When map gets 2 lists it applies the fundhieg
+
+| wouespondin elements: (41 \O) G2 20)
+(43 30) = (“Il 22 33) rejurns a list.
+
+total needs a fold
+Ei ghnake > needs to be appended
+
+| Scanned with |
+| @camscanner™ |

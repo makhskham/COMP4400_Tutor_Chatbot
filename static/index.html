@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutor</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="orb.css">
+<link rel="stylesheet" href="welcome.css">
+</head>
+<body>
+<div class="backdrop">
+  <div class="phone">
+    <div class="notch"></div>
+
+    <div class="statusbar">
+      <span class="time" id="clock">9:41</span>
+      <span class="status-icons">
+        <svg width="18" height="12" viewBox="0 0 18 12" fill="none"><path d="M1 10v1h1V10H1Zm4-3v4h1V7H5Zm4-3v7h1V4H9Zm4-4v11h1V0h-1Z" fill="currentColor"/></svg>
+        <svg width="16" height="12" viewBox="0 0 16 12" fill="none"><path d="M8 10.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6ZM3.8 6.8a6 6 0 0 1 8.4 0l-1.2 1.2a4.2 4.2 0 0 0-6 0L3.8 6.8Zm-2.6-2.6a9.8 9.8 0 0 1 13.6 0L13.6 5.4a7.6 7.6 0 0 0-11.2 0L1.2 4.2Z" fill="currentColor"/></svg>
+        <svg width="24" height="12" viewBox="0 0 24 12" fill="none"><rect x="1" y="1" width="20" height="10" rx="2" stroke="currentColor"/><rect x="2.5" y="2.5" width="16" height="7" rx="1" fill="currentColor"/><rect x="22" y="4" width="1.5" height="4" rx="0.5" fill="currentColor"/></svg>
+      </span>
+    </div>
+
+    <header class="app-header">
+      <div class="avatar"></div>
+      <div class="header-text">
+        <div class="title">Tutor</div>
+        <div class="subtitle" id="subtitle">COMP-4400 &middot; qwen3:8b</div>
+      </div>
+      <button class="reset-btn" id="resetBtn" type="button" title="Start a new conversation" aria-label="Start a new conversation">
+        <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M22 12a10 10 0 0 1-14.8 8.8L3 22l1-4.1A10 10 0 1 1 22 12Z"/>
+          <path d="M8 12h8m-4-4v8"/>
+        </svg>
+      </button>
+    </header>
+
+    <!-- mastery rings per unit and the streak; filled in by app.js once a question has been answered -->
+    <div class="progress-strip" id="progress" role="group" aria-label="Quiz progress by unit" hidden></div>
+
+    <main class="messages" id="messages" aria-live="polite">
+      <div class="day-divider"><span>Today</span></div>
+      <div class="row bot">
+        <div class="avatar-sm"></div>
+        <div class="col">
+          <div class="meta"><span class="name">Tutor</span></div>
+          <div class="bubble bot">Hi! Ask me anything about COMP-4400: Hoare logic, Prolog, Scheme, lambda calculus, or the LLM/RAG unit.</div>
+        </div>
+      </div>
+    </main>
+
+    <div class="typing-row" id="typingRow" role="status" aria-label="Tutor is replying" hidden>
+      <div class="avatar-sm"></div>
+      <div class="bubble bot typing"><span></span><span></span><span></span></div>
+    </div>
+
+    <div class="suggest" id="suggest" role="group" aria-label="Suggested replies" hidden></div>
+
+    <footer class="composer">
+      <textarea id="input" rows="1" placeholder="Message (type \ for λ)" autocomplete="off" aria-label="Message"></textarea>
+      <button id="sendBtn" class="send-btn" aria-label="Send">
+        <svg viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M3 11.5L21 3l-6 18-4-7-8-2.5z"/></svg>
+      </button>
+    </footer>
+
+    <div class="home-indicator"></div>
+    <section class="welcome" id="welcome" aria-labelledby="welcomeTitle">
+      <div class="welcome-copy">
+        <h1 id="welcomeTitle" aria-label="Hello"><span aria-hidden="true"><span>H</span><span>e</span><span>l</span><span>l</span><span>o!</span></span></h1>
+        <p>Meet your COMP-4400 study buddy</p>
+        <p class="welcome-hint">Click to start</p>
+      </div>
+      <button class="welcome-orb" id="welcomeOrb" type="button" aria-label="Get started with Tutor"><span class="welcome-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <span class="orb-face" aria-hidden="true"><span class="orb-color"><i class="orb-blob violet"></i><i class="orb-blob rose"></i><i class="orb-blob warm"></i></span><svg viewBox="0 0 100 100"><g class="welcome-gaze"><path class="orb-eye" transform="translate(37 0)"/><path class="orb-eye welcome-right" transform="translate(63 0)"/></g></svg></span><svg class="welcome-star" viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="wsFill" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff3fb0"/><stop offset=".6" stop-color="#f26ccb"/><stop offset="1" stop-color="#ffa9cf"/></radialGradient><linearGradient id="wsRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd18a"/><stop offset=".55" stop-color="#ff9fd2"/><stop offset="1" stop-color="#8fd6ea"/></linearGradient></defs><path d="M50 0Q54 46 100 50Q54 54 50 100Q46 54 0 50Q46 46 50 0Z" fill="url(#wsFill)" stroke="url(#wsRim)" stroke-width="3" stroke-linejoin="round"/></svg>
+      </button>
+    </section>
+  </div>
+</div>
+<script src="rich.js"></script>
+<script src="visuals.js"></script>
+<script src="app.js"></script>
+<script src="welcome.js"></script>
+</body>
+</html>

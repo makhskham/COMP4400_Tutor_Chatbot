@@ -1,0 +1,69 @@
+iar reereesmnsnnneemmrmre
+— Oneue: mT
+{a) (apply +'sP) becomes Cr 1.2.3) which 1S 6 ie it also gives the right number al By
+Bw + uae on each dem ent ceparatel y, sof fob 4123) ir get the list mii
+mckeD 0 ‘Ist Hote mat Sdreace the codes Structure. exactly _
+rt0 Is es.b and —F
+aunt +0 Ist )d to gives 6, since addition doesn’t care dour order wily
+mes
+Lists and Vow to build and taketem apart =
++ Lists. €.9.. (4.2 35 or Cab c) cae Empty \ist is O,. ; a
++ We put quote” ”” +o say “Hus is dato, dowk evaluate ix: “(| 2 3). 3
+Every list.is either. emp nee ova first. element plus a rest (which itself isa list). eA
+© (cor a gives Ane first element fro
+e (edv (st gives everything except Hest element =e
+* (vons. x Is a aatas hew Kst by putting x on the Front of Ist on
+EXPRESSION” eer l + (null 21st). Sie when
+cor ‘Cabc)) a Hyst_elemen\: fie list iS_empty,
+Cedy | (ocd) | (pe) Ye vest (list. i 2) buil tne USPC y2)
+(edy '(a)). 4c) vest ee ewpty out of tS Ov eee at berg
+cons 'a '(bc)) Co be) Ta ‘in front ~ pulang ie mu
+(cance ‘Cab) ‘Ced )) | [Cabded ab) as one element Ba
+{cco (ody ‘Gabe Th take rest, then first mi
+hekinin forcdios| | tT 1a a
+4 “ (lambda (x) G x4 Vis o Hickok with no
+Cekeine dada} xt & nee name, exactly like Myoxt. Calting i it looks. Be
+Ceaeting add 4d _Clambaa (x) Cex. Dy, ute (add 5) wid gives 6. 5
+ole yse it: CP tes FYhen value. elfe- “value),
+
+> nese two mean tne Same____|* Condition
+[ob Luleg mai (< ds 48 2) gives 4
+
+{ rw
+1B]
+
+~ Recursion, onlists | “(define (surnist)_ SRRPCE 7. ze
+se there Ore no loops a function. Hak GE feu ? (st | a
+
+26 ANGE Uses a. Sandard 2-part patter « E
+
+4. P Wise cases if the list is empty (quit Z ?)vetuen a Fived lets Sebe rl Coun Cede ist)DD =
+-__oyGwer, pe SHALE Le, bt
+2. Recurcive case otherwise, deal with, car dina recurse| (sum 7123) Tye
+wihe car. = (+ 1 (sum {C2 399). 13, iy.
+
+| =(+4_ (4+ 2(sum7Gyy, | =
+
+—Funchons ave Vales (“high order funtfions”) =f te LF 3(sum’ OM) |g
+A function tat takes tr returns 4 function is called eit 42 \3loDy 1] 4 5
+higher-order’ i) | fh | | tig
+dement and colte the resulF sin a.new fig ks 7
+
+* map Applies a function to ever
+ba ‘Cmitp (embda OO Cx tye i Cos. 3.) sgives (144).
+¢ fold (or reduce) eolla Seq whale list into one value. Nests {vom right
+_Cfoldy £ it 7123 N= (84 F208 3 nib),
+E: yaa works from +e left, Feeching in one element aba time and carrying an
+mulator” Che panied resule)'. At bate Step ikcalls (4 elemen Paced mu i)
+
+resale herons nLW OccUmulato br
+ad fe ) 173) _pSstovts with 'O then call$ (con$1'O2) then.
+(4on$2 <at>) and $0.
+
+FA alist anol calls the action, with iu? (ists elements;
+
+© apply takes O function an
+as rs vguements. Copply +23) is Ct 12 3) whch is. 6
+
+! Scanned with
+| © camScanner™ |

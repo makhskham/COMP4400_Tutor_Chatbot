@@ -1,0 +1,69 @@
+Veer tots ;
+
+tele
+
+ta) Ff
+
+s)e
+
+Q™ The fetlewing bs a program for which Precticate?
+
+pct),o).
+pCCHIT), ©) c- per, wy, nae ye 1.
+
+(a) Member (c) Sort
+
+((b) Lengn ) (d) Plus One
+
+B ee
+Q21. Which of the following in a functional rewrite of the following?
+
+(define (eum Int)
+(if (mull? tat) o
+(+ (ear let) (sum (ede Int )))))
+
+Question 1 options:
+
+\ (©) Goldr + 0 1st) _
+
+(a) (apply + ist)
+‘(d) (foldl + © 1st)
+
+(b) (map + lst)
+
+Q22. What is the result of (cons 'a '(b c))
+{ (a) (abc) (c) (bc a)
+(b) ((a) bc) “ (d) error
+Q23. The result of (map (lambda (x) (lambda (y) (+ x y))) '(1 2)) is
+(| © A list of functions\
+(a) 3
+
+[
+
+(a) (2 4)
+(b) (lambda (y) (+ 1 y) lambda (y) (+ 2 y))
+
+Q24. The result of ((car (map (lambda (x) (lambda (y) (* x y))) '(2 3))) 4) is
+(c) 12
+
+_(a) 6
+Coy ay (d) error
+
+Q25. The result of (map car '((1 2) (3 4) (5 6))) is
+(a) (1 (c) ((1) (8) (5))
+(b) (2 46) (d) ((2) (4) (6))
+
+Q26. The result of (foldl cons '() '(1 2 3)) is
+(a) (123) (c) (((1) 2) 3)
+(d) (3 (2 (1)))
+
+(b) (3 2 1)
+
+Q27. The result of the following is
+
+(map (lambda (x) (x 2))
+(list (lambda (y) (+ y 1))
+(lambda (y) (* y 3))))
+
+! Scanned with |
+{ © camScanner |

@@ -1,0 +1,34 @@
+Source program
+
+Compilation and execution
+
+compiler
+(Lexical Analysis | Token Sequence (Syntactic Analysis
+(scanning) (parsing)
+
+Symbol Table
+
+x
+
+Semantic
+Analysis
+
+Intermediate code)
+
+on
+Code Abstract Program
+Optimization
+
+Abstract Program
+(Optimized)
+
+i ——
+Code Object Program Loader / Linker!
+Generation (Native Code) ee
+
+Target Program
+
+q
+| Input Data — Computer | output Data |
+
+/38

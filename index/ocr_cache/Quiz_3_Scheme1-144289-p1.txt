@@ -1,0 +1,25 @@
+Question 1 1/1 point
+
+Why does typing (1 2 3) at the prompt give an error?
+
+O The list is too short
+
+v® A list is evaluated as a function call, and 1 does not evaluate to a procedure
+O Numbers cannot appear in lists
+O It needs a semicolon
+
+Question 2 1/1 point
+Given
+
+(define a 7),
+match each exnression to its value:
+a,'a, (+23), ((+ 2 3))
+v® 7,a,(+2 3), error
+O 7,7,5,5
+O a,7,5,error
+O 7,a,5,5
+Question 3 1/1 point
+
+What is (cdr ‘(a (b c))) ?
+
+O (b c)

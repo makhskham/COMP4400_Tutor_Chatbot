@@ -1,0 +1,23 @@
+Question 10
+
+Datalog is most commonly used for:
+
+O Symbolic Al programming
+O Theorem proving
+v® Database querying and static analysis
+
+O Natural language processing
+
+Question 11
+
+Which statement is TRUE?
+O Left recursion is illegal in context-free grammars
+O Left recursion always terminates in Prolog
+
+v® Left recursion is acceptable in CFGs but problematic in Prolog
+
+O Prolog automatically eliminates left recursion
+
+1/1 point
+
+1/1 point

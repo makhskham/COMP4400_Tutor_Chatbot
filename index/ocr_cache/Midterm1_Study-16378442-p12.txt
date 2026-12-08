@@ -1,0 +1,132 @@
+agent Oe F(x xD iS. used for:
+(a) encoding aatural Aumbers
+Co Creating reuaive Stiipure |
+« Pertowning Church-Tuving conversion
+|_(d)fliminating free variablds ae
+
+eae Te it eestlog (Ax XX )CAXXX) when |
+
+@Cives Dx XxX
+Cb) Terminates in 3
+
+vombina tor Y= Af. (Ax. F ,
+
+88) |
+a — CAy-Y ID
+
+AV) Ax Cy
+
+OAK KY. x
+(x Ory. 4
+
+dx cantoins o predex (ky.u)x
+
+ir canstill Fede Axix f vg" ®
+
+2) () Ax.y x who; Ody Ay. xy. Ove already P normal
+and both contain an nedex (reduce to y and vx)
+
+> ler Me Axx xx Then MM reduces to WM
+which reduces to MMMM, and s6 on.
+(Compare with (Ax-x x rx. x x) which loops
+ani Our, growing.
+
+wich is NOT in normal form? |
+
+Beet of app ia Cuirch numeral 3.
+
+lait Cuecesson ina And (2.
+
+(b) 2 ean 3
+
+Q4I) Which Statement about n-reoluctignis comech)
+ais OO MN> Mx: “Ni
+() Dx -fx > x _@) xs? yy
+
+nome evaluation,
+Az.-22( 22 22) 4valwates to:
+(2-22) (A2.22).
+
+Q42) \n call-b
+fe Ay. rr De
+
+iii dda
+
+Evaluation gets stuck |
+
+Tne rumen 3 is “app Ply f three, iimes 40x" $0
+3 suce | apes Succ iiwaes o
+Ss
+
+Succ(suec Csuce 1)) i825 3 “al
+
+noreduction i is, Av: § x > (when x ist free inf).
+©) is _P-reduetion ond. (4). is &- renaming
+
+1 ()Call-by-value yoluates first and diverge s
+
+{.Coll-by-name Substitutes the argue ment without:
+2yaluating it firs t,
+
+2- Function body Xy.y nevermentions x So the looping
+meeps i threwn away. Result is Ay. 5
+
+Akores that:
+
+sedation armenia
+(A) conversion prgewes normal forms ay
+
+Quit) Which of these coetiale jeaplements Church
+
+ok
+
+numeral addition CPL
+(nce eendlataD hn A. m(nf)
+(Cb) Am nvm (Az.n)O__(d) ‘Am. An. ran
+Fas 16) Wein is & valid lambda. exprecsion?
+
+a
+
+(a)x.y Y) () ean
+Gy A-Gcyp
+
+QB) The Unuvelr Rosser tieorem ei
+i [FALSE
+
+> FALSE: Co reduction can (00 p)
+
+4. To add m and n: teas fF ntimes to x(n +x then
+
+m more times (m+
+ax, pe EGES
+
+2. Thats Am.
+©is Paitiicdligd avid (4) is exponentiation
+
+©(x. dxy empty bod § (A)A(xy).x a parameter
+must hea single varlawle So boty: invalin. (a) ate)
+
+() NOON x _ 1S missing Cpavanthesis So INVALID.
+
+Qubyihichisnok part of lambda calculus? [_ (Q4t What is the vecuit i e auc. of " Ay. x)
+
+by Variables c)Applicatio 1 CY) dy.y O) Ayex (©) Az, ny 1° a
+|_(b) Actratrion (G) Ascignment-
+
+[ J.Me orquennent is a tee waishlt bbw function
+
+ug) iv lambda term covtectly represents TRuE?| “ has a bound v (ne idé wiih io a name clash
+
+ct R: OES | 2. Rename the lovund one (x22, ian ert
+
+ml. Substiture bi> FALSE: FALSE (A
+
+Qawali i mavenal-toim of: 2+ Unfold FALSE = eA ALF, So RSP df. de » (yy)
+
+tn o (Ax tay Y)) FALSE 3. First 0 amir ' npaed (FALSE) ? 4.) (Ay. as
+
+3 FALSE 4- Weide applied dy. -Y gives Aye iy.
+Coy ry) (Ad (xr) Cay.) (with TRUE nt get xx
+
+| Scanned with
+| Bcamscanner |

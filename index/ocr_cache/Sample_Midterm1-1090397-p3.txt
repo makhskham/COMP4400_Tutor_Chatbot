@@ -1,0 +1,66 @@
+Qu.
+
+Qi5s.
+
+Q16.
+
+Qi7.
+
+Q1g.
+
+Q1g.
+
+Page 3 of 8
+
+\ (a) A cut that changes the logical meaning (c) A cut asec only in recursive predicates
+(b) A cut that improves efficiency without changing
+answers —mibiealhion (d) A cut that fails
+
+What does this output:
+
+(a)X=sa;xXed (c) K = b onl
+(b) false _ [a= ss)
+
+What is the output of
+a(X) :- X=a.
+a(X) :— X=b.
+r(X) :— q(X), !.
+2 4(X).
+(a)XKsaj;xXeb (c) X = bonly
+(b) X = aonl: (d) None of the above
+
+What is the result of the following:
+
+P({], 0).
+P([_IT], N) :— p(T, Nl), N is N14 1,
+
+?— p([a, b, c], X).
+
+(a) x=1; ((c) x=3;
+
+(b) xX=2; (d) X=1; X=2; X=3;
+
+The returning result for the following program is
+
+p(x, (X!_]).
+p(X, (HIT]) :- p(X, T).
+?- p(X, [a,b,c]).
+
+(a) X=a; (c) X=c;
+
+The first returning result of the following program is
+
+p({J,¥).
+p(CAIX],Y) :- member(A,¥), p(X,Y).
+| ?- p (fal, fa, c, b)).
+
+(a) a (d) yes
+
+(b) b
+
+(c) ¢ (e) no
+The first returning result of the following program is
+
+p((],Ys,Ys).
+p((XIXs], Ys, (X1L2)) :- p(Xs, Ys, L2).
+| ?- p([a,b], Y, [a,b,c])

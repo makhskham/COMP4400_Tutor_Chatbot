@@ -1,0 +1,14 @@
+Question 10
+Under normal order,
+IF TRUEaQ
+
+reduces to:
+
+v@ 4
+O Q, so it diverges
+
+O TRUE
+
+O Ay. a
+
+1/1 point

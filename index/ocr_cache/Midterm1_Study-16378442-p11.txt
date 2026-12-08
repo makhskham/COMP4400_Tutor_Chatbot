@@ -1,0 +1,75 @@
+_ K[r€ducion: Reimoving 4 pointless wrapper = |
+Xf x ety when x isvit free in $. Me function “take x andl collt on ik” behaves
+eKauy like f ikkelf.
+
+Normal form; And vy nol everything kaas one
+Aq ere rae is in inorhrolt for, 2 ult when No.more reduction apply » We cwunr
+
+‘both B andy whae typically a f>-normel form ofly mules ou frtedl exes. Some
+
+obnatsinae never ¢top :
+
+(RK. RX) CAK XX) 2x. Xx) (Axe x) D> eee (loops forever’, same sized
+
+ORR XX) COX K XX) MMM > MMMM « (loops forever, Qrowing
+
+Evalue oni ode aid chan Rosser, i Le naa Leu Asks
+n Mere Ove cereraf_redycible pieces Cr exes w ou reduce
+=> »Normal order reduceg ue isin > A ppliative order: il ted ces inner pleces
+outermost redex Hct (coli - ficgs “atid bebo 0 argue-
+Sd aiguemeits are eval nated | meats. are evaluated before the pana
+until) needed’. is applied
+
+Toke (Ax) (CAx-x v )(Ax-x ). Norma) order throws away the looping ijnsnael
+ond returns mM, whereas io pplleative order Hries to. reduce the omquenent First pe
+avid twos. forever. tthe Church-Ros ser theorem Says tat if an expression can be
+~—gedced 2 different. ways, fot. results| can be. eduted. further ta COMmon) =
+form. 8d A.normal. pom, ARAL RXISES, iS anon even. though it might nor
+
+ne fedelabie by every St trategy. | | |
+| a
+
+-todin 1 dat with, functions A |
+Since we res. notping bub Lateral we encode booleang and! numbers as Ametions, ££
+“Gab leans ore funttrons Ot pits ove of 2 Arquements: —_
+—FRUE = Ab-APie Cretums the Hirst Oiguement) (sae eich)
+_FALSE= At. ARF Creturns te second arguement)
+
+An “if is ten free: b AB gives A ith is TRUE. ards) iF FALSE, From this jatar ee
+NOT= ‘kx-x FALSE TRUE AND! = = \p.A qi. 4. pene OR=Ap.d \q |. het i
+
+AAA RAR ARR
+
+| | =
+
+liobers-Cchuweh numerals) cay “apply + Haig many times’: =
+a1. = rt. | netessor adds one more 3SUCC=An- fy
+
+=h navaa CF a) oy dion is PLAS An ha AF Aon # Gnd a ae
+
+CC ing “apply #.n tps to ete mmore times.” EE
+
+janaaee binatoy (it
+
+Lambda, expressions have no names, so altinelida cane call ‘Held. The bo btaatbe =A,
+OX es Chg -£ E(x x), Fixes that: iksahsfies Y 4 = gi(1 g))Sog chee
+_geks 6 Copy of Kitset? ta recursive wif -Its Mow You! wrife recursion in_pure lambda eale.
+
+: 36) What is Me nnd form of 4, Rood te bod with Rule 1: KVz means & 2 =
+) * x42) Aa. a)? 2Substitute. x: hal a: fy: (CAa. iE Dadp. ‘aint if:
+you" | 3. inside the body Cha qa AG a rede t and
+
+Aa layyic| | || re dices Av i a \ i , =
+
+5 |. a Libres! as 4D] redex, a at
+
+—\d) 2. | doesn apply Teine? the body Ct abt He
+
+form Lin bis
+
+(IN Nicat on is, Am-dn Atm (n Fie Pa
+
+2 “Exponentiation is Arn iam n CCP
+
+| Scanned with
+| © camScanner™ |

@@ -1,0 +1,54 @@
+i Page 248 saat
+
+(a) A only _— fe) fea
+fm B only ‘S (4) Neither
+
+Q5. Which of the following is a valid Prolog fact?
+
+Parent(john, mary). (4) parent (johns, sary)
+
+Q6. Which pair can NOT unify?
+(a) pCx, a) and p(b, a) (c) p(t(x)) and p(t(a))
+(OR? rey) () pC. 0) and po, «)
+— ai
+Q7. Which Horn clause corresponds to the rule ancestor(X,Y) :- parent(X%,Z), ancestor(Z,Y).
+
+(a) -ancestor(X,Y) Vv parent(X, Z)
+
+Te) —parent(X, ,Z) V ~ancestor(Z,Y) V ancestor(X, vy) \
+e parent(X, 2 Z) V ancestor(Z,Y) V ancestor(X,Y)
+
+(d) sancestor(X,Y) Vv parent(X,Z)v ancestor(Z,Y)
+
+Q8. Prolog uses which strategy for resolution?
+
+(a) Breadth-first (io) Repent latcarsice Y
+
+(b) Bottom-up (d) Random
+
+Q9. What happens when Prolog backtracks?
+
+(a) Deletes facts (c) Restarts the program
+
+(b) Reorders clauses {ay-undoes™ variable bindings \
+
+Q10. Which statement best summarizes the difference?
+
+—_.
+
+(a) Prolog is weaker but safer than Datalog (a) Dataog is a restricted, decidable subset of Pro-
+(b) Prolog is a restricted subset of Datalog |
+(c) They are equivalent =
+Q11. Datalog is most commonly used for:
+(a) Symbolic AI programming (c) Database querying and static analysis)
+(b) Theorem proving @ 1 Natural language processing
+Q12. Which statement is TRUE? CFG stands for context free grammar,
+ee
+(a) Left recursion is illegal in context-free gram- (c) Left recursion is acceptable in CFGs but prob- |
+mars ic-in-Prolog——___ !
+(b) Left recursion always terminates in Prolog (d) Prolog automatically eliminates left recursion
+
+Q13. What is a green cut?
+
+Scanned with
+{ GcamsScanner ;

@@ -1,0 +1,115 @@
+/* Chat avatars keep the soft halo; the welcome orb has its own, set in the second rule. */
+:where([data-orb]) {
+  --orb-halo: radial-gradient(ellipse 44% 45% at 39% 50%,#ec9d65de 0%,#ffc39570 48%,#ffca9c12 76%,#ffca9c00 100%),
+    radial-gradient(ellipse 43% 47% at 59% 46%,#b67bd9de 0%,#d49bea75 50%,#dda3f212 77%,#dda3f200 100%);
+}
+:where(.welcome-orb) {
+  --orb-halo: radial-gradient(ellipse 42% 46% at 30% 52%,#ffb787cc 0%,#ffc9a28f 40%,#ffd8b840 70%,#ffd8b800 100%),
+    radial-gradient(ellipse 40% 38% at 62% 22%,#c795f0b3 0%,#d9b4f680 45%,#e6cffa30 75%,#e6cffa00 100%),
+    radial-gradient(ellipse 38% 36% at 66% 80%,#d2a5f4a6 0%,#e1c0f870 50%,#e8d0fa28 78%,#e8d0fa00 100%);
+}
+[data-orb] { position: relative; overflow: visible; background: none; }
+[data-orb]::before {
+  content: ""; position: absolute; inset: -50%; pointer-events: none;
+  background: var(--orb-halo); opacity: .75; filter: blur(5px);
+}
+.orb-face, .orb-color, .orb-face svg, .orb-burst { position: absolute; inset: 0; width: 100%; height: 100%; }
+.orb-face { overflow: hidden; border-radius: 50%; background: #fffaff; }
+
+/* The glass sphere, drawn in CSS: a pastel base, three drifting colour blobs, and a pale shell.
+   Sizes are in container units (cqw) so the same orb scales from the 24px chat avatar up to
+   the full-width welcome orb. The shell stays clear for the first 58% of the radius, so more
+   of the orb is saturated and only the very edge goes pale. */
+.orb-color { container-type: size; overflow: hidden; border-radius: 50%; background: linear-gradient(180deg, #fce7d5, #f9cee7 49%, #fffaff); }
+.orb-color::after {
+  content: ""; position: absolute; inset: 0; border-radius: 50%;
+  background: radial-gradient(closest-side, #fff0 58%, #ffffff3d 88%, #ffffff94 100%);
+  box-shadow: inset 0 0 0 .3cqw #ffffffb3;
+}
+.orb-blob { position: absolute; display: block; border-radius: 50%; }
+.orb-blob.violet { left: .6%; top: 20.9%; width: 75.2%; height: 69.7%; background: radial-gradient(closest-side, #9142ff 0, #9142ffd1 40%, #9142ff00 100%); }
+.orb-blob.rose { left: 20.9%; top: 14.8%; width: 84.2%; height: 68.5%; opacity: .88; background: radial-gradient(closest-side, #fb65b0 0, #fb65b0d1 40%, #fb65b000 100%); }
+.orb-blob.warm { left: 10%; top: 4.8%; width: 69.7%; height: 63.6%; opacity: .91; background: radial-gradient(closest-side, #ff7b00 0, #ff7b00d1 40%, #ff7b0000 100%); }
+@media (prefers-reduced-motion: no-preference) {
+  .orb-blob.warm { animation: warm-flow 9s ease-in-out infinite; }
+  .orb-blob.rose { animation: rose-flow 11s ease-in-out infinite; }
+  .orb-blob.violet { animation: violet-flow 10s ease-in-out infinite; }
+}
+@keyframes warm-flow { 33% { transform: translate(-15.45cqw, 13.64cqw); } 67% { transform: translate(7.88cqw, 19.39cqw); } }
+@keyframes rose-flow { 33% { transform: translate(-11.21cqw, -18.18cqw); } 67% { transform: translate(-37.27cqw, 2.12cqw); } }
+@keyframes violet-flow { 33% { transform: translate(26.67cqw, -10.91cqw); } 67% { transform: translate(18.18cqw, 8.18cqw); } }
+
+.orb-eye {
+  d: path("M0 32C0 36 0 40 0 44");
+  stroke: white; stroke-width: 7; stroke-linecap: round; fill: none;
+  transform-box: fill-box; transform-origin: center;
+}
+.orb-burst { overflow: visible; pointer-events: none; }
+.orb-heart { fill: #ff9cbe; stroke: #ffe0ec; stroke-width: 3; filter: drop-shadow(0 1px 0 #dc518b); }
+.orb-star { fill: #d894ed; stroke: #ffdfa8; stroke-width: 2; }
+[data-orb="happy"] .orb-eye { d: path("M-7 27C-2 23 2 23 7 27"); stroke-width: 5; }
+
+@media (prefers-reduced-motion: no-preference) {
+  [data-orb="normal"] .orb-eye { animation: tutor-blink 6s ease-in-out infinite; }
+  [data-orb="thinking"] .orb-face svg { animation: tutor-think 2.6s ease-in-out infinite; }
+  [data-orb="happy"] .orb-face { animation: tutor-joy 2.8s ease-in-out; }
+  [data-orb="happy"] .orb-eye { animation: tutor-smile 2.8s ease-in-out; }
+  .orb-burst { animation: tutor-burst 2.8s ease-out both; }
+  .app-header [data-orb="normal"] .orb-eye { animation: header-blink 32s ease-in-out infinite; }
+  .app-header [data-orb="normal"] .orb-face { animation: header-motion 32s ease-in-out infinite; }
+  .app-header [data-orb="normal"] .orb-face svg { animation: header-gaze 32s ease-in-out infinite; }
+  .app-header [data-orb="normal"]::before { animation: header-pulse 32s ease-out infinite; }
+  .phone:has(.welcome:not([hidden])) .app-header [data-orb]::before,
+  .phone:has(.welcome:not([hidden])) .app-header [data-orb] .orb-face,
+  .phone:has(.welcome:not([hidden])) .app-header [data-orb] .orb-face * {
+    animation-play-state: paused;
+  }
+}
+
+/* 5s neutral, 7s gaze, 5s neutral, 7s gaze, 5s neutral, 3s spin and pulse. */
+@keyframes header-gaze {
+  0%, 15.625%, 37.5%, 53.125%, 75%, 100% { transform: none; }
+  19%, 22%, 61%, 64% { transform: translateX(-13%); }
+  26%, 29%, 56%, 58.5% { transform: translateX(13%); }
+  33%, 35%, 69%, 72% { transform: translateY(16%); }
+}
+@keyframes header-motion {
+  0%, 15.625%, 37.5%, 53.125%, 75%, 90.625% { transform: none; }
+  19%, 22%, 61%, 64% { transform: translateX(-2px) rotate(-7deg); }
+  26%, 29%, 56%, 58.5% { transform: translateX(2px) rotate(7deg); }
+  33%, 35%, 69%, 72% { transform: translateY(2px) scale(.97); }
+  93.5% { transform: rotate(360deg) scale(1.06); }
+  97%, 100% { transform: rotate(360deg); }
+}
+@keyframes header-blink {
+  0%, 7%, 8%, 44%, 45%, 82%, 83%, 100% { scale: 1; }
+  7.5%, 44.5%, 82.5% { scale: 1 .2; }
+}
+@keyframes header-pulse {
+  0%, 90.625%, 100% { opacity: .75; transform: scale(1); }
+  93.5% { opacity: 1; transform: scale(1.3); }
+  97% { opacity: .75; transform: scale(1); }
+}
+
+@keyframes tutor-blink { 47%,51% { scale: 1 .2; } 0%,44%,54%,100% { scale: 1; } }
+@keyframes tutor-think {
+  0%,100% { transform: translate(0,0); }
+  28%,57% { transform: translate(6%,-7%) scaleY(.86); }
+  77%,88% { transform: translate(-5%,-3%); }
+}
+@keyframes tutor-joy {
+  0%,14%,44%,100% { transform: none; }
+  19% { transform: translateY(1px) rotate(-3deg); }
+  28% { transform: translateY(-3px) rotate(4deg); }
+  36% { transform: translateY(-1px) rotate(-2deg); }
+}
+@keyframes tutor-smile {
+  0%,15%,94%,100% { d: path("M0 32C0 36 0 40 0 44"); stroke-width: 7; }
+  21%,85% { d: path("M0 32C0 32 0 32 0 32.1"); stroke-width: 6; }
+  30%,73% { d: path("M-7 27C-2 23 2 23 7 27"); stroke-width: 5; }
+}
+@keyframes tutor-burst {
+  0%,23% { opacity: 0; transform: translateY(7px) scale(.7); }
+  38%,56% { opacity: 1; }
+  88%,100% { opacity: 0; transform: translateY(-19px) scale(1.08); }
+}

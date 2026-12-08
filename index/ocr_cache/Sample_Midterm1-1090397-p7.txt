@@ -1,0 +1,49 @@
+oo Pag tots
+
+[ow (©) (As cay ae en)
+(4) The eveal wat ion ge tortor
+
+™ ome implements Church numeral addition (PLUS)?
+Am-An-Af-z.mf (nf) ) (c) Am.An.Af.m(nf)
+
+am ()) Am.An.m(Az.n)0 (4) Am.An.mn
+
+Q45. Which of the following is a valid lambda expression?
+
+(a) Ax.x y) (c) (Ax.)xy
+
+fb) ax(xy) | (d) A(x y)-x
+Q46. Which of the following is not part of the lambda calculus?
+
+(a) Variables (c) Application
+
+{b) Abstraction oo)
+
+Q47. What is the result of -reduction of (Ax. Ay. x) y ?
+(a) Ay. y peo
+(b) Ay. x Ax. ¥
+Q48. Which lambda term correctly represents TRUE?
+(c) Ax. x
+
+a) At.Af. f
+| 7 MAE t_) (d) Ab. b
+Q49. What is the normal form of:
+(Ab. b (Ax.x) (Ay.y)) FALSE
+(c) FALSE
+
+(a) Ax.x
+Ct avy) (@) Qxx) Avy)
+
+Q50. In the expression Ax.(x y), which variables are free?
+(c) x and y
+
+(a) x onl
+j @) me \ (d) none
+Q51. Which expression is in G-normal form?
+
+(b) (Ax.(x x)) (Ax.(x x)) (d) (Axy) z
+
+Q52. Which expression has no normal form?
+
+: Scanned with
+| © camScanner |

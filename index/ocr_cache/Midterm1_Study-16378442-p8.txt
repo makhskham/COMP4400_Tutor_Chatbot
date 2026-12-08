@@ -1,0 +1,74 @@
+(deling len Clambdg Clst) (slide 44)
+) Winn feature allows Scneme to impl-]— Creduce +.0 (map Clambda (x). 1) Is #39)
+
+| ednt lenath witrours recursion > | Crqplanbda G1) Is*) replaces avery element ality 1 &
+(a) Toil reouvsion stil ceanrsion | and reduce +0 then adds tre ones up whe sad
+(b 1 not o Scheme Featire]  Cunts the elements.
+
+33 as is what map andl reduce are ssa
+at zy €Va rm an not used Sune is cage Lt
+4 Dyrhnate sagt unrelated ised
++. Each element becomes 1 to tne lsh is (111) ic
+31) what. ise result 9. Starting value is 1, not 0
+oe + Anna caw ) 1123) » Expo Ring fold gives te 4(r1 G11) oa
+“@3 “ON 6 JV 3.) 4a4= Donen be Othen+ 3 = 4 al
+3D) REUIE cp Coldrr OGrap(lanbdaO Dias} 1. i nap retuns X so list is SHI C12 att oa
+(a> 0) 4 (cS Ab) 2.142.030) ie 4+ 243026 0 !
+
+es (n. Word Coun F- Map Reduce > whit | - TMap Reduce counts in a huge. collection 2p
+does Me! cont reer using MOY Malhines «Tre stages are > BE
+a) Sos ort of shaffie 4- (Map each hauling reads Q cunkog tei re
+
+vega [cai ‘pefore shu and enlts.a_Cword,1) pair for even woed it Sees
+Repieces reducer sti needed |. 2. Shn}fle: al pairs withthe fame word Gre Seat pre
+ae Removes Sivp Words i]. | aoross te network to te Same mocdine.
+
+3. Reduce dat mavhiné adds 4p the ts} foreach word BE
+
+| aie Feat te gve athine’s ehunkceods. “Hu catthe dog,’ it Sends Cthe, t)écak, 1) D) Ee
+ait
+
+he Fixe A wenspra is a mini-reducer that.muns locally on each may ers. ourpur
+
+DATE Shunt le. ibe tans (rhe, 1) Che, 4 ) intoCthe, 2) - Jt Fi f ai =
+
+[any rea ifor: ( Chine (ca) naar = TWe snput “e-2 - _)fsatistot 5 thing [td
+
+_ Ot (ntl?! fe dy. expr) | { “iat 7) aot? him " "3 ft, Br
+
+_(Coar exp ie lol a Me if. Cede: expr) i$.(- [9 = 3 whit. Wa pe
+Coase ade. exp TOME t empty ‘So we take tne else. ranch, case_
+
+Ce. (ar ex} DCarted ra rey Py 2/4Mo tose Fey, (cade expr) is the 294, so =
+A (cw expr) (cor dy Gr cap DD 3. piel Cause. The clause. Cr...) ‘matches
+
+fiver Cement and Giri is swe whok vest s"wiHhout. recursio points to higher
+e fold’ nects to tne vight while fold} tek order. anions fines itive ad HERECTR30
+ome Chementratadme into an.accum-_ oT waluate A rOLUrsive prin (ike
+
+: aN. 1-9-8) | | |} es ("= 222) matth#s =, so Het 2Aetouse ans.
+L ed ©)none | 4 i Cea expr). is4
+te 4. _(a)3 ae (cay expr). i$ CZ-3)then acl #9). =
+4S. Ma a>, faadl (car.s.).of Matis. 2 mz
+ae Result of: Geline Tal expr) So. tho regulk is (— 1.2) wach ised |
+Gh Galil? Ceaceree |_| oem eee
+_iCearexpr) | | Clause call § cal on the. ligt instead of iain element
+Cease (ead expr) {tt 4. (eal <2-3)). operadtoris so C1 Gal 2-3)
+C4. Ce (car emp mcg 2 Gal'(2-3) hag neti $0 (-2 Cal é>) Dae
+| — Celaegetenctrey 3..(eal(3)) , Here (cdrexpr) is O.s0 the 7
+fats d- VE ial “aba “Lage ease celui (bar expr) wlaieal is 3.
+(a)=1 |! aed red Ps bel cal! |} | estti | | |
+Oo | Ore Aa (eal 23) ) = C-23)=-4 -
+ce) 2 Lah eet 4. Eat =a 3) al(+ 4-4) 42 |
+TRECAP | | | ;
+«cons adds 4p He font, caigthe | * + dampisl "9 runs q. first than £ {az6o
+
+omy
+
+wlator and can reverse ot list. \vuttroll He calls First Hea unwind — st
+«Starting valine of 0 fold aways tales park (Q3
+
+in thedesult (Q31) 4 a eel (ORK vs 3s) | 1]
+
+Scanned with
+| Bcamscanner |

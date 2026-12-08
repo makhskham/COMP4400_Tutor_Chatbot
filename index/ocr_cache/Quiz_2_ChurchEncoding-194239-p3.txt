@@ -1,0 +1,16 @@
+Question 8 1/1 point
+
+What is the normal form of TRUE FALSE?
+
+O FALSE
+O TRUE
+
+v@ y- FALSE
+
+O dy-y
+Question 9 1/1 point
+What does
+
+2 NOT TRUE
+
+reduce to, where 2 is the Church numeral Af.Ax. f (f x)?

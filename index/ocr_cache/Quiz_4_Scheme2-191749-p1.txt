@@ -1,0 +1,33 @@
+Question 1 1/1 point
+
+What is the result of
+(cons ‘a ‘(b c))
+v® (a b c)
+
+© (a)bc)
+
+O (bc a)
+
+© error
+
+Question 2 1/1 point
+
+The result of
+(reduce + O (map (lambda (x) 1) ‘(a b c d)))
+is
+O (1111)
+OQ 0
+v@ 4
+© error
+
+Question 3 1/1 point
+The result of
+(map (lambda (x) (lambda (y) (+ x y))) "(1 2))
+is
+O 2 4)
+
+O (lambda (y) (+ 1 y) lambda (y) (+ 2 y))
+
+v@ A list of functions
+
+O 3

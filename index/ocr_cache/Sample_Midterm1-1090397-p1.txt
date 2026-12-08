@@ -1,0 +1,54 @@
+Comp-4400; MipTenm Exam 1 (2026)
+
+tunel Ue Cengguetiinener wets 7? Custom
+You may use this exam booklet your seratch paper ton eesh enue “The exe of eaten. eal
+
+sheet. The duration ts 70 minutes, Thie ta ¢ pe
+question.
+
+Q1. What is the output of the following:
+
+pi- Pp-
+
+r P. L
+
+(a) true Vr 7
+(b) false (a) syntax error
+
+Q2. What is the result of running query 7- p. on the following two programs ?
+
+Program I
+P:- Pp, a
+q:
+Program II
+P :i— q, P-
+q-
+
+(c) The first loops, the second terminates
+
+(a), Both terminate
+(d) The first terminates, the second loops
+
+Both loop
+
+Q3. What is the result of running ?-a. on the following?
+
+b.
+a.
+
+ere
+
+(a) true @itstctooy
+(b) false (d)-dépends on Prolog implementation
+
+Q4. Which version of the program terminates for ?7- p.?
+Option A
+
+P i- p.
+Pp.
+
+P.
+P:- p.
+
+' Scanned with |
+| @camscanner™ |

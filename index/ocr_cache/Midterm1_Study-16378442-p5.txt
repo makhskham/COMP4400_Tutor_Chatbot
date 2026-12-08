@@ -1,0 +1,73 @@
+Pane:
+
+Qi) ie cr returning result (s+ ppend: the third list is ie Hist lis F
+pctd, ¥s Ys). lowed Tahar felon. Since she third arguemen F
+r(oihsh My Cae 4 CXs¥6 12.06 fully town Ond the Second if untnown, Prolog
+
+fee ¥» Lab, el works. our whats mucsin
+of Oi Se! GED ui
+
+4. (fab), ¥,Caib,c] ents clause 2with X= ,X%s=(b J. Te Hid Atguement [a IL-2]
+must a fay b,c] 90 L2=Tb,c]
+
+2-p(CbJ, al) matanes louse 2 with Xb ,Xs=01,s0 L2= [e}.
+
+3. Pty, Y tel mates clauce 1 (Ys, Ys), so Ye [e]
+
+Ac alone is wrong because) is alish namely whatever must be appended to [a,c] to get b4,<]
+
+Quo) wil Predicate is is? | Same shape as Alb ,with 0 for empty list and +4
+pC], 0), ev element, 50 irs Cb)length. fF isnt member,
+pi iT], XO: “PLD Y, xis Yet. | because Mares no equatity ey. on HoIK nor
+(oMember "@©Sork | Sork because teres no womparison between
+
+Leng (d)Plus One glomens$ (nd not Plus One because it doesnt
+
+Sea jaye Anumber and add one.
+A.metMod for ay Pepa tae question
+1.Write Me clauses ~in order
+2. ah sine “eh » tind Me Heck clause whose head unifies, and write down the
+nM i
+lace the pdt with that clause body ond repeat goin eee hr.
+rn a goa Fai ‘acetal the hate cdi ce potat.. if You mebta !, cross amp
+tne altemattyes ih cuts.
+
+Scheme and Map Reduce (G2 si) Ape
+
+_ Sueme is essentially. Me lamb da cataus with extra
+
+Every tiniig is write an parantheses with (Me Operator cst (pretiy notation2, So
+Reve io 5 and C*(+-2 3) (/6 2)) is is. he Main Fools are:
+
+FoRM MEANING FO PRAMPLE
+Combda Ge) body) tre function Ax.body (lambda (x) iG x pL
+deine (f x) .,)- novne o function" (detine (sq x) (*x x))
+“{ai2t at) quor-e zg list, dort walvate it | ‘Ca bo)
+(ons a Ist) put a on the tyont (wns ‘a ‘(oc)) aves (abc)
+(ear let) [Cdr Ist) 'firct element FeveayHing use Cedar ’(al «)) oives (bc)
+iam f Ist) apply + t9 avery e lement Cap sq (2 3)) gives 449)
+ce oki
+
+‘The two folds: Both ula se- list imto a single value using a tWo- drguemen F
+function FOnd O Starting value init:
+aciRRe A 4 a wt, psp Cfoldv £ intr ’C12 3 is C1 (4 2C4 3 initd),
+$ slides’
+« £o\d)i works PROM the lef so So (fold | £ init Cl. 2 28) is CE3(¢ 2¢F4 mit). Th
+passes the Clement first , “qccumulator Secon
+
+24) Funchonad ‘ounite oF sum Pattern: base case 0, otherwise uombine the fiat
+(detine (sam \st) | Clement with Me recersive result <with +),
+
+Gt (null? sf) ©
+C+ Ceav Is 1) (sumed [st “Sarina value, Combine the head with the
+result tov de tail” js Syact(y *me Shape
+
+(a) (apply + Ist
+ah ppl Lo\dy = Gili 6 tat) gies Ga hed Ct 9 Do
+
+b) Cmop+ Ist
+c : ae —*—_fov_ 3) Win is the Same nesting
+OS And Nncaitat ceecurtion .
+
+| Scanned with
+| © camScanner™ |

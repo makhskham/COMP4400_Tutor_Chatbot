@@ -1,0 +1,40 @@
+Question 4
+Which Horn clause corresponds to the rule
+
+ancestor(X,Y) :- parent(X,Z), ancestor(Z,Y).
+O -ancestor(X,Y) V parent(X,Z)
+
+v® -parent(X,Z) Vv ~ancestor(Z,Y) v ancestor(X,Y)
+O parent(X,Z) V ancestor(Z,Y) v ancestor(X,Y)
+
+O -ancestor(X,Y) Vv parent(X,Z) Vv ancestor(Z.Y)
+Question 5
+
+The result of
+
+(map (lambda (x) (x 2))
+(list (lambda (y) (+ y 1))
+(lambda (y) (* y 3))))
+
+© Alist of functions
+© (26)
+O (35)
+
+v®@ (34)
+
+Question 6
+
+The result of
+(foldl cons ‘() (1 2 3))
+is
+O (1 2 3)
+v@ (321)
+
+© (1) 2)3)
+© (3 (2(u))
+
+1/1 point
+
+1/1 point
+
+1/1 point

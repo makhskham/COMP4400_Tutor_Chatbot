@@ -1,0 +1,50 @@
+﻿Tutor (qwen3:8b) -- type 'quit' to exit
+
+student> what's the difference between a green cut and a red cut in prolog?
+  [retrieved] 6_CutOperation#15 (0.75), 6_CutOperation#26 (0.70), 6_CutOperation#22 (0.69)
+tutor> The difference between a green cut and a red cut in Prolog lies in whether removing the cut changes the answers. A green cut does not affect the answers, while a red cut is essential for correctness. Green cuts are safe optimizations, whereas red cuts make clause order part of the meaning.
+
+student> ok that makes sense, is a red cut always a bad idea to use?
+  [retrieved] Midterm2_Answers#38 (0.39), Midterm_1_Study_Guide#13 (0.39), Midterm2_Answers#22 (0.37)
+tutor> No, a red cut isn't always a bad idea. It can be necessary for correctness in certain cases, such as when the program relies on the cut to control the flow of execution. However, it should be used with caution because it can change the logical meaning of the program and make it less predictable.
+
+[quick check, prolog] Why can clause order change whether a Prolog query terminates?
+
+student> what is the weakest precondition for x := x + 1; {x = 5}?
+  [retrieved] Assignment_4_Walkthrough#5 (0.63), Assignment_4_Walkthrough#2 (0.59), khamzal_4400_assignment_hoare_logic#2 (0.58)
+tutor> The weakest precondition for the assignment `x := x + 1` with the postcondition `{x = 5}` is found by substituting backward. 
+
+Start with the postcondition `x = 5`. Before the assignment, the value of `x` would have been `x = 5 - 1`, which simplifies to `x = 4`. 
+
+So, the weakest precondition is `x = 4`.
+
+student> insert 3 into the min-heap [2, 5, 4, 15, 9, 6], what do I get?
+  [retrieved] 11_LLM2_ThinkingModels#109 (0.68), 8_LLM1_Ollama#130 (0.63), 8_LLM1_Ollama#164 (0.61)
+  [tool call] simulate_heap_insert({'key': 3, 'heap': [2, 5, 4, 15, 9, 6]}) -> {'result': [2, 5, 3, 15, 9, 6, 4], 'path': [7, 3]}
+tutor> Inserting 3 into the min-heap `[2, 5, 4, 15, 9, 6]` results in the array `[2, 5, 3, 15, 9, 6, 4]`. The key 3 moved up from index 7 to index 3 during insertion.
+
+student> show me an example of mergesort on [8, 3, 5, 1, 9, 2]
+  [retrieved] 4_MapReduce#15 (0.48), 12_LLM3_RAG#54 (0.48), 12_LLM3_RAG#48 (0.47)
+  [tool call] trace_mergesort({'array': [8, 3, 5, 1, 9, 2]}) -> {'result': [1, 2, 3, 5, 8, 9], 'steps': [{'type': 'split', 'depth': 0, 'array': [8, 3, 5, 1, 9, 2], 'left': [8, 3, 5], 'right': [1, 9, 2]}, {'type': 'split', 'depth': 1, 'array': [8, 3, 5], 'left': [8], 'right': [3, 5]}, {'type': 'split', 'depth': 2, 'array': [3, 5], 'left': [3], 'right': [5]}, {'type': 'merge', 'depth': 2, 'left': [3], 'right': [5], 'result': [3, 5]}, {'type': 'merge', 'depth': 1, 'left': [8], 'right': [3, 5], 'result': [3, 5, 8]}, {'type': 'split', 'depth': 1, 'array': [1, 9, 2], 'left': [1], 'right': [9, 2]}, {'type': 'split', 'depth': 2, 'array': [9, 2], 'left': [9], 'right': [2]}, {'type': 'merge', 'depth': 2, 'left': [9], 'right': [2], 'result': [2, 9]}, {'type': 'merge', 'depth': 1, 'left': [1], 'right': [2, 9], 'result': [1, 2, 9]}, {'type': 'merge', 'depth': 0, 'left': [3, 5, 8], 'right': [1, 2, 9], 'result': [1, 2, 3, 5, 8, 9]}]}
+tutor> The mergesort process on `[8, 3, 5, 1, 9, 2]` splits the array into smaller parts, sorts them, and merges them back. Here's a summary:
+
+1. **Split**: `[8, 3, 5, 1, 9, 2]` → `[8, 3, 5]` and `[1, 9, 2]`.
+2. **Split**: `[8, 3, 5]` → `[8]` and `[3, 5]`; `[1, 9, 2]` → `[1]` and `[9, 2]`.
+3. **Merge**: `[3]` and `[5]` → `[3, 5]`; `[9]` and `[2]` → `[2, 9]`.
+4. **Merge**: `[8]` and `[3, 5]` → `[3, 5, 8]`; `[1]` and `[2, 9]` → `[1, 2, 9]`.
+5. **Merge**: `[3, 5, 8]` and `[1, 2, 9]` → `[1, 2, 3, 5, 8, 9]`.
+
+Final sorted array: `[1, 2, 3, 5, 8, 9]`.
+
+  [8, 3, 5, 1, 9, 2] split -> [8, 3, 5] | [1, 9, 2]
+    [8, 3, 5] split -> [8] | [3, 5]
+      [3, 5] split -> [3] | [5]
+      [3] + [5] merge  -> [3, 5]
+    [8] + [3, 5] merge  -> [3, 5, 8]
+    [1, 9, 2] split -> [1] | [9, 2]
+      [9, 2] split -> [9] | [2]
+      [9] + [2] merge  -> [2, 9]
+    [1] + [2, 9] merge  -> [1, 2, 9]
+  [3, 5, 8] + [1, 2, 9] merge  -> [1, 2, 3, 5, 8, 9]
+  sorted: [1, 2, 3, 5, 8, 9]
+

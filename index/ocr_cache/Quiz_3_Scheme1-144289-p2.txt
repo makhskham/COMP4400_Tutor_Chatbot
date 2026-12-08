@@ -1,0 +1,23 @@
+Question 4 1/1 point
+What is
+(list '(+ 2 1) (+ 2 1)) ?
+O ((+ 2 1) (+ 2 1))
+O 83)
+v@ (+21)3)
+O (+213)
+Question 5 1/1 point
+What is (if '() 4 5) , and why?
+O 5, because '() is false
+v® 4, because anything other than #f is treated as true
+© anerror, because the test is not a boolean
+© unspecified
+Question 6 1/1 point
+
+Which expression evaluates to ((a b) c) ?
+
+O (cons ‘(a b) 'c)
+
+© (append ‘(a b) ‘(c))
+v@® (list '(a b) 'c)
+
+O (cons ‘a '(b c))

@@ -1,0 +1,22 @@
+Question 7
+(- 10 (- (- 1 2) 3))
+evaluates to
+v@® 14
+O 4
+O -4
+O -14
+Question 8
+((+ 2 3))
+
+is
+
+O45
+O (5)
+
+v@® error
+
+oO 9
+
+1/1 point
+
+1/1 point

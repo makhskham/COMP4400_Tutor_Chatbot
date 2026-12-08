@@ -1,0 +1,18 @@
+﻿[heap-sequence] temperature 0.0, thinking off WRONG given=[8, 42, 17, 35]      expected=[8, 35, 17, 42]      tokens= 256 wall=6.3s
+[heap-sequence] temperature 0.8, thinking off WRONG given=[8, 42, 17, 35]      expected=[8, 35, 17, 42]      tokens= 231 wall=5.8s
+[heap-sequence] temperature 1.5, thinking off OK   given=[8, 35, 17, 42]      expected=[8, 35, 17, 42]      tokens= 403 wall=8.3s
+[heap-sequence] default temperature, thinking on OK   given=[8, 35, 17, 42]      expected=[8, 35, 17, 42]      tokens=1302 wall=21.7s
+[parent-chain ] temperature 0.0, thinking off OK   given=7                    expected=7                    tokens= 117 wall=4.3s
+[parent-chain ] temperature 0.8, thinking off OK   given=7                    expected=7                    tokens= 118 wall=4.0s
+[parent-chain ] temperature 1.5, thinking off OK   given=7                    expected=7                    tokens=  78 wall=3.4s
+[parent-chain ] default temperature, thinking on OK   given=7                    expected=7                    tokens= 299 wall=6.7s
+[load-factor  ] temperature 0.0, thinking off WRONG given=0.69                 expected=0.7                  tokens=   8 wall=2.5s
+[load-factor  ] temperature 0.8, thinking off OK   given=0.7                  expected=0.7                  tokens=  50 wall=3.1s
+[load-factor  ] temperature 1.5, thinking off WRONG given=0.69                 expected=0.7                  tokens=   8 wall=2.4s
+[load-factor  ] default temperature, thinking on OK   given=0.7                  expected=0.7                  tokens= 993 wall=17.0s
+[tail-call    ] temperature 0.0, thinking off OK   given='no'                 expected='no'                 tokens=   6 wall=2.6s
+[tail-call    ] temperature 0.8, thinking off OK   given='no'                 expected='no'                 tokens=   6 wall=2.4s
+[tail-call    ] temperature 1.5, thinking off OK   given='no'                 expected='no'                 tokens=   6 wall=2.4s
+[tail-call    ] default temperature, thinking on OK   given='no'                 expected='no'                 tokens= 233 wall=5.7s
+
+wrote C:\Users\makhs\Desktop\KHAMZAL110120302\Fall 2026\COMP-4400 Principle of Programming Languages\Chatbot Project\transcripts\params_experiment.md

@@ -1,0 +1,43 @@
+Question 1
+
+Which of the following is a valid Prolog fact?
+v® parent(john, mary).
+
+O Parent(john, mary).
+
+O parent(john mary).
+
+© Parent(john, mary)
+Question 2
+
+Which pair will NOT unify?
+© P(X, a) and p(b, a)
+
+v® p(X, X) and p(a, b)
+© PIf(xX)) and pifla))
+
+© Pt, a) and p(b, a)
+Question 3
+
+Given the program:
+
+p:-q.
+q.
+
+What is the result of querying
+
+?- p.
+
+v@®@ true
+
+O false
+
+O infinite loop
+
+O error
+
+1/1 point
+
+1/1 point
+
+1/1 point

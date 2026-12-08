@@ -1,0 +1,76 @@
+﻿10_LLM2_Foundation.pdf: 184 chunks
+11_LLM2_ThinkingModels.pdf: 132 chunks
+12_LLM3_RAG.pdf: 295 chunks
+13_LLM4_FineTuningandDistilling.pdf: 118 chunks
+1_Overview.pdf: 35 chunks
+2_Lambda.pdf: 25 chunks
+3_Scheme.pdf: 35 chunks
+4_MapReduce.pdf: 34 chunks
+5_Prolog.pdf: 97 chunks
+6_CutOperation.pdf: 66 chunks
+7_AxiomaticSemantics.pdf: 206 chunks
+8_LLM1_Ollama.pdf: 173 chunks
+9_LLM1_GBNF.pdf: 199 chunks
+Assignment_1.pdf: 3 chunks
+Assignment_2.pdf: 2 chunks
+Assignment_3.pdf: 5 chunks
+Assignment_4.pdf: 5 chunks
+Assignments Explained\Assignment_1_Walkthrough.pdf: 15 chunks
+Assignments Explained\Assignment_2_Walkthrough.pdf: 9 chunks
+Assignments Explained\Assignment_3_Walkthrough.pdf: 11 chunks
+Assignments Explained\Assignment_4_Walkthrough.pdf: 22 chunks
+Chapter5.pdf: 75 chunks
+khamzal_4400_assignment_hoare_logic.pdf: 6 chunks
+khamzal_4400_assignment_lambda.pdf: 4 chunks
+khamzal_4400_assignment_scheme.pdf: 3 chunks
+Midterm 1 Study Guide\Midterm_1_Study_Guide.pdf: 56 chunks
+Midterm 2\Guide\Midterm_2_Guide.pdf: 134 chunks
+Midterm 2 Study Guide\Midterm_2_Extra_Practice.pdf: 84 chunks
+Midterm 2 Study Guide\Midterm_2_Study_Guide.pdf: 47 chunks
+  (no extractable text) Midterm1_Study.pdf
+Midterm2_Answers.pdf: 84 chunks
+  (no extractable text) Quizzes\Quiz 1_LambdaCalculus.pdf
+  (no extractable text) Quizzes\Quiz 2_ChurchEncoding.pdf
+  (no extractable text) Quizzes\Quiz 3_Scheme1.pdf
+  (no extractable text) Quizzes\Quiz 4_Scheme2.pdf
+  (no extractable text) Quizzes\Quiz 5_Prolog.pdf
+  (no extractable text) Sample_Midterm1.pdf
+
+2184 chunks total, embedding...
+  embedded 64/2184
+  embedded 128/2184
+  embedded 192/2184
+  embedded 256/2184
+  embedded 320/2184
+  embedded 384/2184
+  embedded 448/2184
+  embedded 512/2184
+  embedded 576/2184
+  embedded 640/2184
+  embedded 704/2184
+  embedded 768/2184
+  embedded 832/2184
+  embedded 896/2184
+  embedded 960/2184
+  embedded 1024/2184
+  embedded 1088/2184
+  embedded 1152/2184
+  embedded 1216/2184
+  embedded 1280/2184
+  embedded 1344/2184
+  embedded 1408/2184
+  embedded 1472/2184
+  embedded 1536/2184
+  embedded 1600/2184
+  embedded 1664/2184
+  embedded 1728/2184
+  embedded 1792/2184
+  embedded 1856/2184
+  embedded 1920/2184
+  embedded 1984/2184
+  embedded 2048/2184
+  embedded 2112/2184
+  embedded 2176/2184
+  embedded 2184/2184
+
+wrote C:\Users\makhs\Desktop\KHAMZAL110120302\Fall 2026\COMP-4400 Principle of Programming Languages\Chatbot Project\index\chunks.json and C:\Users\makhs\Desktop\KHAMZAL110120302\Fall 2026\COMP-4400 Principle of Programming Languages\Chatbot Project\index\vectors.npy (2184 chunks, 384 dims)

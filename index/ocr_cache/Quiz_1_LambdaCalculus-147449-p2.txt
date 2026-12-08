@@ -1,0 +1,38 @@
+Question 5
+
+What is the normal form of:
+
+(Ab. b (Ax.x) (Ay-y)) FALSE
+
+O Ax.x
+v® Ay.y
+
+O FALSE
+
+© (Ax.x) (Ay-y)
+
+Question 6
+
+In the expression Ax. (x y), which variables are free?
+
+O x only
+v®@ yonly
+
+O x and y
+
+© none
+
+Question 7
+
+Which expression is in B-normal form?
+O (Ax.x) y
+O (Ax. (x x)) (Ax. (x x))
+v® Ax. (x y)
+
+O (Ax.y) z
+
+1/1 point
+
+1/1 point
+
+1/1 point

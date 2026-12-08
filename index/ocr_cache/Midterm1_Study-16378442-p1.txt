@@ -1,0 +1,75 @@
+Chae variables. “i” “Mone. means.
+
+COMPUYOD MIDTERM | STUDY
+
+1. Prolog .Datalog and CFG’s (Q\- Q12)
+
+Tre Sig idea: logic programming
+yom Scheme: is a function
+
+“Program |
+Frog > Prolog: is a set of facts and mules
+2.0- proloa : rent Chit ht
+QPeg? peta tt duight) Ans
+father (X,Y) 3- parent (x, ) male (x). /- ne
+Sark states someting true, and it ends in a. period °
+oA re reads. nia sheet wh, mere: ae ng it a Fan a omnia means
+“ong x vine" t hae Whove vay 8 Xis ve Mather of Y X ig the parent
+!
+
+‘Aovedle aquestion , written 2- father Coill, w)..,
+for_aW that’ makes _it true
+nays As ating witha lowercase letter Coil! pare
+
+and prolog Searche,
+an ave constant
+
+mec .Wovd $ starting. with anu percase (ether. or —CX,Y
+
+‘(dont i what
+
+How. jlolog | Searches ‘
+
+— te, th qe et anne |
+the _clkuses top to bottom. in te
+3. a a i Bic low One clause_all way do
+ray
+
+4. aber ade fails, backtrack, ringatiag. retum to the
+whire gnother Clause wat _availahle/,
+"made since Hen, dad. ry the ner dase.
+
+Un HULtion—
+
+undo Hu variovble bindings
+
+thic_ls. 7
+
+wn fiers trying
+vost recent @lace
+
+dine matues terms by unification: wo Hrms unif y it Some Unoice
+
+eS for Mer vaviwbles makes tem i
+
+Ponte uni le with the Lame ¢ eh with teh
+
+Thdpdchctiedebdebetcedatasttesdatabiah pbledotaebebt
+
+_(a)4tme i (oy ratinite loop velow Nd is hOvey reached , b bas
+_(b) false. Cd) Suntay error prelog never faite qu of of a ret clause
+@ $ ie nevt one.
+
+So it never badetrac'
+
+~& variable uniffes nen ) oath bound to ik.
+of...) Yop Fes. ie mo) ae and aumber of argue
+ment ts mate oath fy: airwise.
+A variable nat vy 3 Ie mutt g € Same value Both times.
+O41: What is the ouxput of} To prove p, Protog tries the Arst claus
+pl $= p. p whieh Sh, i Stop rove p, Hirst prove p” w%
+p- ines send’ it, into’ the rgt ¢ tla Ke ,agaig
+— d a at » forever, The tack sits
+
+| Scanned with
+| © camScanner

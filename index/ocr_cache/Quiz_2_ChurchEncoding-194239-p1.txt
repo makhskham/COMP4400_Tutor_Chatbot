@@ -1,0 +1,38 @@
+Question 1 1/1 point
+Using TRUE = At.Af.t, what does TRUE A B reduce to?
+Y@A
+
+O B
+
+O AB
+
+O BA
+
+Question 2 1/1 point
+
+Which lambda term is the Church numeral 2?
+O AF.AX.f Xx
+O AF.AX.f f x
+v® AF.AX.f (Ff x)
+O AF.AX.f x x
+Question 3 1/1 point
+Let TWO = Af.Xx.f (f x). What does
+
+TWO ga
+
+reduce to?
+
+O 88a
+v@ 8(ga)
+
+O 8a
+O a
+Question 4 1/1 point
+
+Which term correctly defines the successor operation on Church numerals?
+
+© AfaAx.An-f (n fx)
+O AnaAFAx.f (n)
+O  AnaAfAx.n fx
+
+Y®@® AnAfArxF (n fx)

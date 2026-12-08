@@ -1,0 +1,20 @@
+Question 11 1/1 point
+
+Which of the following is a valid Q¢-conversion of the lambda term Ax. (xy)?
+
+© Ay. (yy)
+O Ay. (zy)
+O Az. (xz)
+Y® dz. (zy)
+
+Question 12 1/1 point
+
+What does the Church-Rosser theorem state about beta-reduction in the lambda calculus?
+
+Every lambda term is guaranteed to terminate and reach a unique normal form.
+Beta-reduction is strictly commutative and associative for all expression pairs.
+
+v® If a term can be reduced via different paths to two distinct terms, those two terms can be further
+reduced to a common term (confluence).
+
+O Normal forms can only be reached using applicative-order reduction strategies.

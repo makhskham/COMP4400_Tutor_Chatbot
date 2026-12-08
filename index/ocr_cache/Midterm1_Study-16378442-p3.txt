@@ -1,0 +1,142 @@
+{Qs} Frolnd utes. wud thrategy
+
+ution ?
+(a) Breadth - first
+Ce Bo thom = Mp
+
+Ato) Which statement best Summarized
+the difference 2
+
+GoPro is weaker but SaPer tran Datalog
+Pfrshes As arestrictéd subset of Datalag
+
+leye equivalent
+7a) Dataloa ica. ecincledideaaable™) of
+subset of Prolog:
+
+QW.) Datalog 1s mostcommonly wsed for:
+(a) Symbolic. Al prog ‘ma
+
+&
+
+Gy Narra larigtae’ provering
+
+Gia) Whidh Statement (s TRUE? CFG
+Stands for context free grammar
+(a) left Ceunsion is illegal ‘in CFG
+Co lett recursion _olwaus terminates in Oy
+Rp errant ae
+but problematic ins Prolog:
+
+@)Prolo paleo italy chunk att es
+_ leet vsion__
+
+_ Function symbols and lis
+| Gats and List Programs | (ala *@20) weal dion fue or ata: Nor ‘ee
+
+Readina.
+oC Tis
+
+sine: hy
+
+ture.
+
+Hy list, and _Ca,b, 1] \s
+
+Q%) what ens Whey Prolog backtrack:
+an eletre eres 9 =
+axle Jo He
+
+(bo) Redrders clauses oe
+yk fam dnote Mola
+
+@ Undoes vorio-bt Ying the ne
+bindi a
+
+Paitalog removes tue Features Mat Hat
+Prolog," able to lodp Forever mainly Hanction
+Symbols and tts, anol MeQUAreS 1 tates to be
+Sate” Tue tyde-0 tS that every Datalo
+neu if guaranteed to &rminate Cdectdeable )
+We" cost, of expressive power.
+Prolog: mae powerful ” Datalog: more predictable
+
+| ase handles recursive database auenes
+
+“alt ancestors ” well, and vampiler
+
+pcaple use iF for program analysis. sia
+Aland theorem proving are Prolog’s héme
+
+|
+tae ‘a
+
+IMs, whieh
+«me usual
+
+grammar SO recursion
+after waoniuming
+
+A Gea utiag me lite ExErT is p
+m ‘hn Put it you tranclate
+ito. Prolog It bevomes 22-2,
+calls ¢ Sree and loops. like in’
+fix is +0 vewrite
+
+a ea. on Me ngh
+
+‘allow. ed in Datalog.”
+three items
+
+z
+
+‘a list
+
+eTH( TT] gps "4 list ato its had Cf iste nt) and tail Che rest). So Byb,<]
+
+matuhes CHT I. with =a_and
+
+Te
+
+¢ TX] means "a Vist whore first Sere pireh x, Qnel jaan care, about the rest.”
+
+* Amocr. Iu
+
+ict predicate hac te Same two clause
+
+Sha
+— one clause for L1 Cte base case) and one for TX frit Heel off the head,
+
+veouvce on the tail). That's Wwe cme feuarsion
+
+Sides whith use null? ard dt.
+
+ste ere a®)
+
+See
+
+rewaved those options. When P
+1. Anu_other diadses ve. curten
+be «ried.
+
+n pattern ac the Scheme
+
+when_o goth ast fea 9 backtracts and tries other options. The cut
+folog passe $ through . in a rule bod
+
+predicate are Sdisearde d 80 Fey wil never
+
+2. Any altenakve solutions for yoals +o the left of the at in tat body are
+
+discarded .
+
+Tne oar itsele Ealwinge cuceeds ignd iF onld affects the ule it appear in. It
+
+®_one- wag. dog
+
+r,and once youre throug
+
+iF there’s no goiag back.
+
+| Scanned with
+| © camScanner™ |
