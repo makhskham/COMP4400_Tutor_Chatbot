@@ -4,7 +4,7 @@ A study buddy for COMP-4400 that runs fully on your machine: Flask + pywebview f
 
 ## Presentation
 
-[![Open the interactive presentation](docs/screenshots/presentation_cover.png)](https://makhskham.github.io/COMP4400_Tutor_Chatbot/presentation.html)
+[![Open the interactive presentation](docs/screenshots/presentation_cover.gif)](https://makhskham.github.io/COMP4400_Tutor_Chatbot/presentation.html)
 
 **[Open the interactive presentation →](https://makhskham.github.io/COMP4400_Tutor_Chatbot/presentation.html)**
 
