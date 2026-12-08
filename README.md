@@ -2,6 +2,8 @@
 
 A study buddy for COMP-4400 that runs fully on your machine: Flask + pywebview for the window, Ollama (`qwen3:8b`, `all-minilm`) for the model, and retrieval over your course PDFs and notes.
 
+**[Try the live demo →](https://comp4400-tutor-chatbot.vercel.app)** (deployed on Vercel; see "Deploying" below for how it differs from a local run)
+
 ## Presentation
 
 [![Open the interactive presentation](docs/screenshots/presentation_cover.png)](https://makhskham.github.io/COMP4400_Tutor_Chatbot/presentation.html)
@@ -79,6 +81,31 @@ weights alone are gigabytes. If they'll also drop their own PDFs into `course_pd
 app checks whether the index is current on every launch (`server.py` calls
 `build_index.ensure_index()`) and rebuilds automatically if it isn't, so a new PDF plus a relaunch
 of the `.exe` is enough; no one ever has to run `build_index.py` by hand on the recipient's machine.
+
+## Deploying
+
+The live demo runs on Vercel (`vercel deploy --prod` from this directory, with `api/index.py` and
+`vercel.json` wiring `server.py`'s Flask app up as a Function). Ollama can't run on serverless, so
+`common.py`'s `DEPLOYED` flag (set from Vercel's own `VERCEL` env var) swaps two things at runtime:
+
+- **Chat**: Groq's free API (`openai/gpt-oss-120b` by default; override with `GROQ_MODEL`) instead
+  of local `qwen3:8b`. Needs a `GROQ_API_KEY` environment variable set on the Vercel project. It's
+  a different model with different behavior; the report's `qwen3:8b`-specific findings describe
+  the local model, not this one.
+- **Embeddings**: `fastembed`'s ONNX build of `all-MiniLM-L6-v2`, bundled in `embed_model/` and
+  loaded with `local_files_only` so a cold start never reaches out to Hugging Face. Checked by hand
+  against Ollama's `all-minilm` output before relying on it (~0.99997 cosine similarity, both
+  already unit-normalized), so it searches the existing `index/vectors.npy` without a rebuild.
+
+A few things don't fully carry over to serverless:
+
+- **Quiz progress doesn't persist.** It writes to `/tmp` (the bundle itself is read-only), which is
+  wiped whenever Vercel recycles the instance.
+- **Multi-turn memory is best-effort.** The conversation lives in one in-process object; if a later
+  request lands on a different instance, it won't remember earlier turns.
+- **Citation preview thumbnails mostly won't render.** `slides.py` needs Poppler, which isn't on
+  Vercel; only the handful already cached in `index/slides/` will show. Everything else falls back
+  to a clean 404 instead of an error.
 
 ## Layout
 
