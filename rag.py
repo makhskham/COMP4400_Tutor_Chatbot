@@ -7,16 +7,38 @@ import urllib.request
 
 import numpy as np
 
-from common import APP_DIR, EMBED_MODEL, EMBED_URL
+from common import APP_DIR, DEPLOYED, EMBED_MODEL, EMBED_URL
 
 INDEX_DIR = APP_DIR / "index"
+EMBED_MODEL_DIR = APP_DIR / "embed_model"
+
+_local_embedder = None
 
 
 def _embed_one(text):
+    if DEPLOYED:
+        return _embed_local(text)
     body = {"model": EMBED_MODEL, "input": [text]}
     request = urllib.request.Request(EMBED_URL, data=json.dumps(body).encode())
     with urllib.request.urlopen(request) as response:
         return np.array(json.loads(response.read())["embeddings"][0])
+
+
+def _embed_local(text):
+    """Ollama's all-minilm wraps sentence-transformers/all-MiniLM-L6-v2 and returns unit-normalized
+    vectors. fastembed's ONNX build of the same model produces embeddings cosine-similar to
+    Ollama's at ~0.99999 (checked by hand before wiring this in), so it can search the same
+    index/vectors.npy without rebuilding it. The model files are bundled in embed_model/ and
+    loaded with local_files_only so a cold serverless start never reaches out to Hugging Face."""
+    global _local_embedder
+    if _local_embedder is None:
+        from fastembed import TextEmbedding
+        _local_embedder = TextEmbedding(
+            model_name="sentence-transformers/all-MiniLM-L6-v2",
+            specific_model_path=str(EMBED_MODEL_DIR),
+            local_files_only=True,
+        )
+    return np.array(next(iter(_local_embedder.embed([text]))))
 
 
 def _kind(chunk_id):

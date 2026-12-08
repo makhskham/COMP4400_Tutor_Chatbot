@@ -1,0 +1,14 @@
+.venv
+__pycache__
+*.pyc
+TutorChatbot.exe
+*.ico
+distill
+tests
+transcripts
+build_index.log
+build_index_log.txt
+COMP-4400 Tutor Chatbot Presentation.html
+Presentation Cover.png
+COMP-4400 Tutor Chatbot Report.docx
+COMP-4400 Tutor Chatbot Report.pdf

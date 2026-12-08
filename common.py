@@ -1,4 +1,5 @@
 """Shared configuration for the COMP-4400 chatbot project."""
+import os
 import sys
 from pathlib import Path
 
@@ -9,10 +10,18 @@ from pathlib import Path
 # course folder for any of this to still resolve correctly.
 APP_DIR = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parent
 
+# Vercel sets this automatically at build and runtime. Ollama can't run on serverless, so the
+# deployed demo swaps to a hosted chat model (Groq) and an embedding model bundled into the
+# function itself (see rag.py), instead of calling localhost:11434 like a normal run does.
+DEPLOYED = bool(os.environ.get("VERCEL"))
+
 MODEL = "qwen3:8b"
 EMBED_MODEL = "all-minilm"
 CHAT_URL = "http://localhost:11434/api/chat"
 EMBED_URL = "http://localhost:11434/api/embed"
+
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
+GROQ_MODEL = os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b")
 
 TUTOR_POLICY = (
     "You are a patient tutor for COMP-4400, Principles of Programming Languages: Hoare logic "

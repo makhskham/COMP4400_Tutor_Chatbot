@@ -8,10 +8,13 @@ import sys
 import threading
 from pathlib import Path
 
-from common import APP_DIR
+from common import APP_DIR, DEPLOYED
 from quiz import QUIZ_BANK, UNIT_NAMES, UNIT_ORDER, UNIT_SHORT
 
-DB_PATH = APP_DIR / "data" / "progress.sqlite"
+# The deployed bundle's own folder is read-only; /tmp is the only writable path, and it's wiped
+# whenever a serverless instance recycles, so progress on the deployed demo doesn't persist
+# across cold starts the way it does on a normal run.
+DB_PATH = Path("/tmp/progress.sqlite") if DEPLOYED else APP_DIR / "data" / "progress.sqlite"
 
 _SCHEMA = """
 CREATE TABLE IF NOT EXISTS answers (

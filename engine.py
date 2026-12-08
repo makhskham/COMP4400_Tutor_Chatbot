@@ -13,7 +13,7 @@ from typing import Literal, Optional
 from pydantic import BaseModel
 
 import quiz as quizlib
-from common import CHAT_URL, MODEL, TUTOR_POLICY
+from common import CHAT_URL, DEPLOYED, GROQ_API_KEY, GROQ_MODEL, MODEL, TUTOR_POLICY
 from progress import Progress
 from quiz import QUIZ_BANK, UNIT_NAMES, UNIT_ORDER
 from rag import Retriever
@@ -62,6 +62,8 @@ def _low_content(student, found, min_words=7, min_score=0.25):
 
 
 def ask(messages, tools=None, schema=None, think=False, options=None):
+    if DEPLOYED:
+        return _ask_groq(messages, tools, schema)
     body = {"model": MODEL, "messages": messages, "stream": False, "think": think}
     if tools:
         body["tools"] = tools
@@ -72,6 +74,36 @@ def ask(messages, tools=None, schema=None, think=False, options=None):
     request = urllib.request.Request(CHAT_URL, data=json.dumps(body).encode())
     with urllib.request.urlopen(request, timeout=120) as response:
         return json.loads(response.read())
+
+
+def _ask_groq(messages, tools, schema):
+    """Groq's API is OpenAI-compatible chat completions, not Ollama's native shape: the reply
+    lives under choices[0].message instead of message, and a tool call's arguments come back as
+    a JSON string rather than an already-parsed object. Both are normalized here so the rest of
+    the engine (written against Ollama's shape) doesn't need to know which backend answered."""
+    if not GROQ_API_KEY:
+        raise RuntimeError("GROQ_API_KEY is not set; the deployed demo has no chat backend configured")
+    body = {"model": GROQ_MODEL, "messages": messages, "stream": False}
+    if tools:
+        body["tools"] = tools
+    if schema:
+        body["response_format"] = {"type": "json_object"}
+    request = urllib.request.Request(
+        "https://api.groq.com/openai/v1/chat/completions",
+        data=json.dumps(body).encode(),
+        headers={
+            "Authorization": f"Bearer {GROQ_API_KEY}",
+            "Content-Type": "application/json",
+            # Cloudflare's WAF 403s the default "Python-urllib/..." user agent outright.
+            "User-Agent": "COMP4400-Tutor-Chatbot/1.0",
+        },
+    )
+    with urllib.request.urlopen(request, timeout=120) as response:
+        data = json.loads(response.read())
+    message = data["choices"][0]["message"]
+    for call in message.get("tool_calls") or []:
+        call["function"]["arguments"] = json.loads(call["function"]["arguments"])
+    return {"message": message}
 
 
 def draft_reply(messages, log, tool_log):

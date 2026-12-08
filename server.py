@@ -3,14 +3,17 @@ endpoints. Not meant to be exposed beyond localhost."""
 from flask import Flask, jsonify, request, send_file, send_from_directory
 
 from build_index import ensure_index
-from common import APP_DIR
+from common import APP_DIR, DEPLOYED
 from engine import TutorSession
 from progress import Progress
 from slides import slide_path
 
 STATIC_DIR = APP_DIR / "static"
 
-ensure_index()                           # builds index/ on first run, or whenever a source file changed
+if not DEPLOYED:
+    ensure_index()  # builds index/ on first run, or whenever a source file changed
+    # Skipped when deployed: the bundle's index/ is pre-built and read-only, and a rebuild would
+    # need Poppler/Tesseract, which don't exist on Vercel anyway.
 
 app = Flask(__name__, static_folder=None)
 progress = Progress()                    # quiz progress lives on disk, so a new chat keeps it
